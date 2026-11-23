@@ -1,0 +1,455 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cityride</title>
+</head>
+
+<body> 
+    <header>
+        <nav>
+            <h2>Cityride</h2>
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#Cars">Our Cars</a></li>
+                <li><a href="#About">About us</a></li>
+                <li><a href="#Contact">Contact</a></li>
+                <li><a href="#Sign_in">Sign in</a></li>
+                <li><a href="#Register">Register</a></li>
+                <li><a href="#Booking">Book a Car -></a></li>
+            </ul>
+        </nav>
+        <hr>
+    </header>
+
+    <section id="Home">
+
+        <h1>Welcome to CityRide</h1>
+        <h2>Reserve Your Car</h2>
+        <p>
+            Complete your rental details below.
+            Choose your preferred vehicle, pickup location,
+            rental dates, and additional services.
+        </p>
+
+        <p>Enjoy a comfortable and easy rental experience with CityRide.</p>
+
+        <a href="#Booking">Book Your Car Now</a>
+
+    </section>
+
+    <hr>
+    <!-- Our Cars  -->
+    <section id="Cars">
+
+        <h2>Our Cars</h2>
+
+        <p>
+            CityRide offers different categories of vehicles
+            to meet your needs.
+        </p>
+
+        <h3>Available Car Categories</h3>
+
+        <ul>
+            <li>Luxury & Premium Cars</li>
+            <li>Sports Cars</li>
+            <li>Electric & Hybrid Cars</li>
+            <li>Economy Cars</li>
+            <li>SUVs & Minivans</li>
+        </ul>
+
+        <a href="#Booking">Reserve a Car</a>
+
+    </section>
+    <hr>
+    <!-- Booking-->
+    <main id="Booking">
+
+        <h1>Car Reservation</h1>
+
+        <p>Please complete the following information to request a car.</p>
+
+        <h3>Reservation Steps</h3>
+
+        <ol>
+            <li>Driver Information</li>
+            <li>Trip Details</li>
+            <li>Protection & Confirmation</li>
+        </ol>
+        <!-- Booking Form -->
+        <form>
+
+            <!-- Driver Information -->
+            <fieldset>
+
+                <legend>1. Primary Driver Information</legend>
+
+                <p>Enter the details of the person renting the car.</p>
+
+                <label for="firstName">First Name:</label>
+                <input type="text" id="firstName" name="firstName"
+                       placeholder="First Name" required>
+
+                <br><br>
+
+                <label for="lastName">Last Name:</label>
+                <input type="text" id="lastName" name="lastName"
+                       placeholder="Last Name" required>
+
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@email.com" required>
+
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="+970 59 000 0000" required>
+
+                <br><br>
+
+                <label for="license">Driver's License ID:</label>
+                <input type="text" id="license" name="license" required>
+
+                <br><br>
+
+                <label for="city">City:</label>
+                <select id="City" name="City" required>
+                    <option value="">Select City</option>
+                    <option value="Nablus">Nablus</option>
+                    <option value="Ramallah">Ramallah</option>
+                    <option value="Jenin">Jenin</option>
+                    <option value="Hebron">Hebron</option>
+                </select>
+
+                <br>
+
+                <label for="birthDate">Date of Birth:</label>
+                <input type="date" id="birthDate" name="birthDate" required>
+
+                <p>
+                    Please bring your driving license and identification
+                    when collecting the car.
+                </p>
+
+            </fieldset>
+            <br>
+            <!-- Trip Details -->
+            <fieldset>
+
+                <legend>2. Trip Logistics & Handover</legend>
+
+                <p>Choose your car category, pickup location, and rental dates.</p>
+
+                <label for="vehicle">Vehicle Category:</label>
+                <select id="vehicle" name="vehicle" required>
+                    <option value="">Select Vehicle</option>
+                    <option value="Luxury">Luxury & Premium</option>
+                    <option value="Performance">Performance </option>
+                    <option value="SUV">SUVs & Minivans</option>
+                    <option value="Electric">Electric & Hybrid</option>
+                    <option value="Economy">Economy </option>
+                </select>
+
+                <br><br>
+
+                <label for="pickup">Pickup Location:</label>
+                <select id="pickup" name="pickup" required>
+                    <option value="">Select Pickup Location</option>
+                    <option value="Office">Main Office</option>
+                    <option value="Airport">Airport</option>
+                    <option value="Hotel">Hotel Delivery</option>
+                </select>
+
+                <br><br>
+
+                <label for="returnLocation">Return Location:</label>
+                <select id="returnLocation" name="returnLocation" required>
+                    <option value="">Select Return Location</option>
+                    <option value="Same">Same as Pickup</option>
+                    <option value="Office">Main Office</option>
+                    <option value="Airport">Airport</option>
+                    <option value="Hotel">Hotel Pickup</option>
+                </select>
+
+                <br><br>
+
+                <label for="pickupDate">Pickup Date:</label>
+                <input type="date" id="pickupDate" name="pickupDate" required>
+
+                <br><br>
+
+                <label for="pickupTime">Pickup Time:</label>
+                <input type="time" id="pickupTime" name="pickupTime" required>
+
+                <br><br>
+
+                <label for="returnDate">Return Date:</label>
+                <input type="date" id="returnDate" name="returnDate" required>
+
+                <br><br>
+
+                <label for="returnTime">Return Time:</label>
+                <input type="time" id="returnTime" name="returnTime" required>
+
+                <p>
+                    Choose pickup and return times that suit your trip.
+                </p>
+
+            </fieldset>
+
+            <br>
+            <!-- Protection and Extras -->
+            <fieldset>
+
+                <legend>3. Protection Packages & Extras</legend>
+
+                <p>Choose the services you want to add to your rental.</p>
+
+                <h3>Protection Options</h3>
+
+                <input type="radio" id="premium" name="protection"
+                       value="premium">
+                <label for="premium">
+                    Premium Protection - $45 per day
+                </label>
+
+                <p>
+                    Includes additional coverage and roadside assistance.
+                </p>
+
+                <input type="radio" id="standard" name="protection"
+                       value="standard" checked>
+                <label for="standard">
+                    Standard Coverage - Included
+                </label>
+
+                <p>Basic protection is included with your rental.</p>
+
+                <h3>Additional Services</h3>
+
+                <input type="checkbox" id="extraDriver" name="extraDriver">
+                <label for="extraDriver">
+                    Additional Driver - $25 per day
+                </label>
+
+                <br><br>
+
+                <input type="checkbox" id="meetGreet" name="meetGreet">
+                <label for="meetGreet">
+                    Meet & Greet Service
+                </label>
+
+                <br><br>
+
+                <label for="requests">Special Requests:</label>
+
+                <br>
+
+                <textarea id="requests" name="requests" rows="5" cols="40"
+                          placeholder="Write your special requests here..."></textarea>
+
+            </fieldset>
+
+            <br>
+            <!-- Booking Confirmation -->
+            <fieldset>
+
+                <legend>Booking Confirmation</legend>
+
+                <input type="checkbox" id="agreement" name="agreement" required>
+
+                <label for="agreement">
+                    I agree to the CityRide Rental Agreement
+                    and understand that my booking request
+                    is subject to confirmation.
+                </label>
+
+                <br><br>
+
+                <!-- Requires a backend to process the reservation -->
+                <button type="button">Confirm Booking Request</button>
+
+                <p>Secure Booking | Flexible Rental | Customer Support</p>
+
+            </fieldset>
+
+        </form>
+        <!-- Reservation Summary -->
+        <section>
+
+            <h2>Reservation Summary</h2>
+
+            <h3>Your Rental Car</h3>
+
+            <p>Vehicle: Selected Car Category</p>
+            <p>Rental Service: CityRide</p>
+            <p>Customer Support: 24/7</p>
+
+            <h3>Itinerary Summary</h3>
+
+            <p>Pickup Location: Selected in the booking form</p>
+            <p>Pickup Date: Selected in the booking form</p>
+            <p>Return Location: Selected in the booking form</p>
+            <p>Return Date: Selected in the booking form</p>
+
+            <h3>Example Price Breakdown</h3>
+
+            <table border="1">
+                <tr>
+                    <th>Description</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Car Rental (3 Days)</td>
+                    <td>$1050</td>
+                </tr>
+
+                <tr>
+                    <td>Premium Protection</td>
+                    <td>$135</td>
+                </tr>
+
+                <tr>
+                    <td>Service Fees</td>
+                    <td>$75</td>
+                </tr>
+
+                <tr>
+                    <th>Estimated Total</th>
+                    <th>$1260</th>
+                </tr>
+            </table>
+
+            <h3>Need Help?</h3>
+            <p>Contact our team for assistance with your reservation.</p>
+
+            <p>Phone: +970 599 564</p>
+
+        </section>
+    </main>
+
+    <hr>
+    <!-- About Section -->
+    <section id="About">
+
+        <h2>About CityRide</h2>
+        <p>
+            CityRide is a car rental service that offers
+            comfortable and reliable vehicles for different needs.
+            Our goal is to provide customers with a simple
+            and convenient car rental experience.
+        </p>
+
+        <h3>Why Choose CityRide?</h3>
+
+        <ul>
+            <li>Easy Online Booking</li>
+            <li>Wide Selection of Vehicles</li>
+            <li>Flexible Pickup and Return</li>
+            <li>Customer Support</li>
+            <li>Additional Rental Services</li>
+        </ul>
+    </section>
+    <hr>
+   
+    <!-- Contact -->
+    <section id="Contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            If you have questions about our cars or reservations,
+            you can contact the CityRide team.
+        </p>
+
+        <h3>Send Us a Message</h3>
+
+        <form>
+            <label for="contactName">Your Name:</label>
+            <input type="text" id="contactName" name="contactName" required>
+
+            <br>
+
+            <label for="contactEmail">Email:</label>
+            <input type="email" id="contactEmail"name="contactEmail" required>
+            <br>
+
+            <label for="message">Message:</label>
+
+            <br>
+
+            <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+            <br>
+            <button type="button">Send Message</button>
+        </form>
+
+    </section>
+    
+    <footer>
+        <hr />
+
+        <h2>CityRide</h2>
+
+        <p>
+            Experience premium car rentals with comfort, style, and exceptional
+            service.
+        </p>
+
+        <h3>Quick Links</h3>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html">Our Cars</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <h3>Fleet Categories</h3>
+
+        <ul>
+            <li>Luxury & Premium</li>
+            <li>Performance</li>
+            <li>Electric & Hybrid</li>
+            <li>Economy</li>
+            <li>SUVs & Minivans</li>
+        </ul>
+
+        <h3>Contact & Concierge</h3>
+
+        <div>
+            <p>Phone:+970 599 564</p>
+            <p>24/7 Customer Support</p>
+        </div>
+
+        <div>
+            <p>Email: info@cityride.com</p>
+            <p>Direct Reservation Desk</p>
+        </div>
+
+        <div>
+            <p>Address: Nablus, Palestine</p>
+            <p>CityRide Main Office</p>
+        </div>
+        <hr />
+        <div>
+            <p>&copy; 2026 CityRide. All rights reserved.</p>
+
+            <nav aria-label="Legal Links">
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Rental Agreement</a>
+                <a href="#">Security</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
