@@ -1,40 +1,122 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
-    <meta
-      charset="UTF-8"
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CityRide</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap"
+      rel="stylesheet"
     />
-    <title>Cityride Rental.</title>
-    <nav>
-      Cityride
-      <ul>
-        <li><a href="#Home">Home</a></li>
-        <li><a href="#Cars">Our Cars</a></li>
-        <li><a href="#About">About us</a></li>
-        <li><a href="#Home">Contact</a></li>
-        <li><a href="#Sign_in">Sign in</a></li>
-        <li><a href="#Register">Register</a></li>
-        <li><a href="#Booking">Book a Car -></a></li>
-      </ul>
-    </nav>
-    <hr />
-    <h5 id="Home">The Pinnacle of Automotive Distinction.</h5>
-    <br />
-    <h3>
-      Your Journey. Your Rules. Uncompromising performance, hand-delivered
-      prestige,<br />
-      and seamless curbside arrival across the world’s premier destinations.
-    </h3>
-    <h1>
-      Find the Perfect Car for Every<br />
-      Journey.
-    </h1>
-    <br />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#101827",
+              gold: "#D6B477",
+              charcoal: "#202938",
+              slate: "#727B89",
+              canvas: "#F7F8FA",
+            },
+            fontFamily: {
+              heading: ["Manrope", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
   </head>
-  <body>
+  <body class="bg-canvas font-body text-primary">
+    <header
+      class="sticky top-0 z-50 h-[72px] bg-primary border-b border-charcoal"
+    >
+      <nav
+        class="mx-auto flex h-full max-w-[1440px] items-center justify-between px-12"
+      >
+        <a
+          href="index.html"
+          class="flex items-center gap-2 text-white font-heading font-bold uppercase tracking-[0.12em]"
+          >🚗 CityRide</a
+        >
+
+        <ul class="flex items-center gap-8">
+          <li>
+            <a
+              href="index.html"
+              aria-current="page"
+              class="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="cars.html"
+              class="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+              >Our Cars</a
+            >
+          </li>
+          <li>
+            <a
+              href="about.html"
+              class="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+              >About Us</a
+            >
+          </li>
+          <li>
+            <a
+              href="contact.html"
+              class="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+              >Contact</a
+            >
+          </li>
+        </ul>
+
+        <div>
+          <ul class="flex items-center gap-6">
+            <li>
+              <a
+                href="#Sign_in"
+                class="whitespace-nowrap text-sm font-semibold text-slate transition-colors duration-300 hover:text-white"
+                >Sign in</a
+              >
+            </li>
+            <li>
+              <a
+                href="#Register"
+                class="whitespace-nowrap text-sm font-semibold text-white"
+                >Register</a
+              >
+            </li>
+            <li>
+              <a
+                href="#Booking"
+                class="whitespace-nowrap rounded bg-gold px-4 py-2 text-sm font-semibold text-primary transition-colors duration-150 hover:bg-[#C7A260]"
+                >Book a Car</a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
     <main>
+      <h5 id="Home">The Pinnacle of Automotive Distinction.</h5>
+      <br />
+      <h3>
+        Your Journey. Your Rules. Uncompromising performance, hand-delivered
+        prestige,<br />
+        and seamless curbside arrival across the world’s premier destinations.
+      </h3>
+      <h1>
+        Find the Perfect Car for Every<br />
+        Journey.
+      </h1>
+      <br />
       <img
         src="sleek_midnight_black_porsche_911_gt3_parked_in_front_of_modern_minimalist.png"
         alt="Top car"

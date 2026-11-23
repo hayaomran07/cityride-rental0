@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CityRide</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#101827",
+              gold: "#D6B477",
+              charcoal: "#202938",
+              slate: "#727B89",
+              canvas: "#F7F8FA",
+            },
+            fontFamily: {
+              heading: ["Manrope", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-canvas font-body text-primary">
+    <header
+      class="sticky top-0 z-50 h-[72px] bg-primary border-b border-charcoal"
+    >
+      <nav
+        class="mx-auto flex h-full max-w-[1440px] items-center justify-between px-12"
+      >
+        <a
+          href="index.html"
+          class="flex items-center gap-2 text-white font-heading font-bold uppercase tracking-[0.12em]"
+          >🚗 CityRide</a
+        >
+
+        <ul class="flex items-center gap-8">
+          <li>
+            <a
+              href="index.html"
+              class="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="cars.html"
+              class="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+              >Our Cars</a
+            >
+          </li>
+          <li>
+            <a
+              href="about.html"
+              class="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+              >About Us</a
+            >
+          </li>
+          <li>
+            <a
+              href="contact.html"
+              class="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+              >Contact</a
+            >
+          </li>
+        </ul>
+
+        <div>
+          <ul class="flex items-center gap-6">
+            <li>
+              <a
+                href="#Sign_in"
+                class="whitespace-nowrap text-sm font-semibold text-slate transition-colors duration-300 hover:text-white"
+                >Sign in</a
+              >
+            </li>
+            <li>
+              <a
+                href="#Register"
+                class="whitespace-nowrap text-sm font-semibold text-white"
+                >Register</a
+              >
+            </li>
+            <li>
+              <a
+                href="#Booking"
+                class="whitespace-nowrap rounded bg-gold px-4 py-2 text-sm font-semibold text-primary transition-colors duration-150 hover:bg-[#C7A260]"
+                >Book a Car</a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <footer>
+      <hr />
+      <h2>CityRide</h2>
+      <p>
+        Experience premium car rentals with comfort, style, and exceptional
+        service.
+      </p>
+      <h3>Quick Links</h3>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home </a></li>
+          <li><a href="cars.html">Our Cars </a></li>
+          <li><a href="about.html">About Us </a></li>
+          <li><a href="contact.html">Contact </a></li>
+        </ul>
+      </nav>
+      <h3>Fleet Categories</h3>
+      <ul>
+        <li>Luxury & Premium</li>
+        <li>Performance</li>
+        <li>Electric & Hybrid</li>
+        <li>Economy</li>
+        <li>SUVs & Minivans</li>
+      </ul>
+      <h3>Contact & Concierge</h3>
+      <div>
+        <p>Phone:+970 599 564</p>
+        <p>24/7 Customer Support</p>
+      </div>
+      <div>
+        <p>Email: info@cityride.com</p>
+        <p>Direct Reservation Desk</p>
+      </div>
+      <div>
+        <p>Address: Nablus, Palestine</p>
+        <p>CityRide Main Office</p>
+      </div>
+
+      <hr />
+      <div>
+        <p>&copy; 2026 CityRide. All rights reserved.</p>
+
+        <nav aria-label="Legal Links">
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Rental Agreement</a>
+          <a href="#">Security</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
