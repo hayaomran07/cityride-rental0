@@ -42,8 +42,8 @@
       >
         <a
           href="index.html"
-          class="flex items-center gap-2 text-white font-heading font-bold uppercase tracking-[0.12em]"
-          >🚗 CityRide</a
+          class="flex items-center text-white text-2xl font-heading font-bold tracking-[0.12em]"
+          >🚗 City<span class="text-gold">Ride</span></a
         >
 
         <ul class="flex items-center gap-8">
@@ -239,62 +239,164 @@
       <p>Calculated across 1,400+ successfully completed VIP reservations.</p>
     </main>
 
-    <footer>
-      <hr />
-      <h1>
-        “True luxury is not merely the horsepower under your<br />
-        foot; it is having total control over your time and<br />
-        destination.”
-      </h1>
-      <h5>- The Cityride team.</h5>
-      <hr />
-      <h2>CityRide</h2>
-      <p>
-        Experience premium car rentals with comfort, style, and exceptional
-        service.
-      </p>
-      <h3>Quick Links</h3>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home </a></li>
-          <li><a href="cars.html">Our Cars </a></li>
-          <li><a href="about.html">About Us </a></li>
-          <li><a href="contact.html">Contact </a></li>
-        </ul>
-      </nav>
-      <h3>Fleet Categories</h3>
-      <ul>
-        <li>Luxury & Premium</li>
-        <li>Performance</li>
-        <li>Electric & Hybrid</li>
-        <li>Economy</li>
-        <li>SUVs & Minivans</li>
-      </ul>
-      <h3>Contact & Concierge</h3>
-      <div>
-        <p>Phone:+970 599 564</p>
-        <p>24/7 Customer Support</p>
-      </div>
-      <div>
-        <p>Email: info@cityride.com</p>
-        <p>Direct Reservation Desk</p>
-      </div>
-      <div>
-        <p>Address: Nablus, Palestine</p>
-        <p>CityRide Main Office</p>
-      </div>
+    <footer class="bg-primary text-white border-t border-charcoal py-12 px-6">
+      <div class="mx-auto max-w-[1440px]">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div>
+            <h2 class="text-3xl font-bold mb-4 text-white">
+              City<span class="text-gold">Ride</span>
+            </h2>
+            <p class="text-sm text-slate leading-6">
+              Experience premium car rentals with comfort, style, and
+              exceptional service.
+            </p>
+          </div>
 
-      <hr />
-      <div>
-        <p>&copy; 2026 CityRide. All rights reserved.</p>
+          <div>
+            <h3 class="text-xl font-bold mb-4 text-white">Quick Links</h3>
+            <nav>
+              <ul class="space-y-2 text-sm text-slate">
+                <li>
+                  <a
+                    href="index.html"
+                    class="transition-colors duration-300 hover:text-white"
+                    >Home
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="cars.html"
+                    class="transition-colors duration-300 hover:text-white"
+                    >Our Cars
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="about.html"
+                    class="transition-colors duration-300 hover:text-white"
+                    >About Us
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="contact.html"
+                    class="transition-colors duration-300 hover:text-white"
+                    >Contact
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-4 text-white">Fleet Categories</h3>
+            <ul class="space-y-2 text-sm text-slate">
+              <li class="transition-colors duration-300 hover:text-white">
+                Luxury & Premium
+              </li>
+              <li class="transition-colors duration-300 hover:text-white">
+                Performance
+              </li>
+              <li class="transition-colors duration-300 hover:text-white">
+                Electric & Hybrid
+              </li>
+              <li class="transition-colors duration-300 hover:text-white">
+                Economy
+              </li>
+              <li class="transition-colors duration-300 hover:text-white">
+                SUVs & Minivans
+              </li>
+            </ul>
+          </div>
 
-        <nav aria-label="Legal Links">
-          <a href="#">Terms & Conditions</a>
-          <a href="#">Privacy Policy</a>
-          <a href="#">Rental Agreement</a>
-          <a href="#">Security</a>
-        </nav>
+          <div class="space-y-5">
+            <h3 class="text-xl font-bold text-white">Contact & Concierge</h3>
+            <div class="flex items-start gap-3">
+              <i
+                data-lucide="phone"
+                class="w-5 h-5 mt-1 shrink-0 text-gold"
+              ></i>
+
+              <div class="space-y-1">
+                <p class="text-white font-semibold text-lg">
+                  Phone: +970 599 564
+                </p>
+
+                <p class="text-sm text-slate">24/7 Customer Support</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-lucide="mail" class="w-5 h-5 mt-1 shrink-0 text-gold"></i>
+
+              <div class="space-y-1">
+                <p class="text-white font-semibold text-lg">
+                  Email: info@cityride.com
+                </p>
+                <p class="text-sm text-slate">Direct Reservation Desk</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <i
+                data-lucide="map-pin"
+                class="w-5 h-5 mt-1 shrink-0 text-gold"
+              ></i>
+
+              <div class="space-y-1">
+                <p class="text-white font-semibold text-lg">
+                  Address: Nablus, Palestine
+                </p>
+                <p class="text-sm text-slate">CityRide Main Office</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="mt-10 border-t border-charcoal pt-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between"
+        >
+          <p class="text-sm text-slate">
+            &copy; 2026 CityRide. All rights reserved.
+          </p>
+
+          <nav
+            aria-label="Legal Links"
+            class="flex flex-wrap items-center divide-x divide-charcoal"
+          >
+            <a
+              href="terms_and_conditions.html"
+              class="px-4 text-sm text-slate transition-colors duration-300 hover:text-white"
+            >
+              Terms & Conditions
+            </a>
+
+            <a
+              href="#"
+              class="px-4 text-sm text-slate transition-colors duration-300 hover:text-white"
+            >
+              Privacy Policy
+            </a>
+
+            <a
+              href="#"
+              class="px-4 text-sm text-slate transition-colors duration-300 hover:text-white"
+            >
+              Rental Agreement
+            </a>
+
+            <a
+              href="#"
+              class="px-4 text-sm text-slate transition-colors duration-300 hover:text-white"
+            >
+              Security
+            </a>
+          </nav>
+        </div>
       </div>
     </footer>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+      lucide.createIcons();
+    </script>
   </body>
 </html>
