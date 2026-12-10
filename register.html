@@ -1,109 +1,303 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CityRide|Create Account</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <main>
-        <header id="header">
-            <h2>• CityRide</h2>
-            <p>TERMINAL 07</p>
-        </header>
-        <section id="welcome">
-             <h1>Create Your Account</h1>
-             <p> Join CityRide to unlock exclusive fleet access, <br>streamlined reservations, and dedicated chauffeur <br>concierge. </p>
+
+<body class="bg-[#F8F9FF]">
+
+    <main class="w-full min-h-screen">
+
+        <section class="w-full max-w-[1440px] min-h-screen mx-auto grid grid-cols-1 lg:grid-cols-12 bg-white shadow-2xl">
+
+            <!-- Left Side-->
+        <section class="lg:col-span-5 flex flex-col justify-between p-6 lg:p-12 bg-white">
+                <header id="header" class="flex items-center justify-between mb-8">
+
+                    <h2 class="text-2xl font-bold  text-[#141C2B]">
+                        • CityRide
+                    </h2>
+
+                    <p class="text-xs font-bold  text-[#755A26] bg-[#EFF4FF] px-3 py-2 rounded">
+                        TERMINAL 07
+                    </p>
+
+                </header>
+
+                <section id="welcome" class="mb-7">
+
+                    <h1 class="text-3xl font-bold text-[#141C2B] mb-3">
+                        Create Your Account
+                    </h1>
+
+                    <p class="text-sm  text-[#45474C]">
+                        Join CityRide to unlock exclusive fleet access,
+                        <br>streamlined reservations, and dedicated chauffeur
+                        <br>concierge.
+                    </p>
+
+                </section>
+
+                <form action="" method="post" class="space-y-4">
+
+                    <section class="gap-4">
+                        <section id="first">
+
+                            <label for="firstName" class="block text-sm font-semibold text-[#141C2B] mb-2">
+                                First Name
+                            </label>
+
+                            <input type="text" id="firstName" name="firstName"
+                                placeholder="Haya" required
+                                class="w-full h-12 px-4 rounded bg-[#EFF4FF] text-sm focus:ring-1 focus:ring-[#755A26]">
+
+                        </section>
+
+                        <section id="last">
+
+                            <label for="lastName" class="block text-sm font-semibold text-[#141C2B] mb-2">
+                                Last Name
+                            </label>
+
+                            <input type="text" id="lastName" name="lastName"
+                                placeholder="Vance" required
+                                class="w-full h-12 px-4 rounded bg-[#EFF4FF] text-sm  focus:ring-[#755A26]">
+
+                        </section>
+
+                    </section>
+
+                    <section id="email">
+
+                        <label for="email" class="block text-sm font-semibold text-[#141C2B] mb-2">
+                            Corporate or Personal Email
+                        </label>
+
+                        <input type="email" id="email" name="email"
+                            placeholder="vancej07@gmail.com" required
+                            class="w-full h-12 px-4 rounded bg-[#EFF4FF] text-sm focus:ring-[#755A26]">
+
+                    </section>
+
+                    <section id="phone">
+
+                        <label for="countryCode" class="block text-sm font-semibold text-[#141C2B] mb-2">
+                            Mobile Phone Number
+                        </label>
+
+                        <section class="flex gap-2">
+
+                            <select id="countryCode" name="countryCode"
+                                class="w-32 h-12 px-3 rounded bg-[#EFF4FF] text-sm">
+
+                                <option value="+970">Palestine +970</option>
+                                <option value="+972">Israel +972</option>
+
+                            </select>
+
+                            <input type="tel" id="phone" name="phone"
+                                placeholder="5 ********" required
+                                class="w-full h-12 px-4 rounded bg-[#EFF4FF] text-sm focus:ring-[#755A26]">
+
+                        </section>
+
+                    </section>
+
+                    <section id="password">
+
+                        <label for="password" class="block text-sm font-semibold text-[#141C2B] mb-2">
+                            Password
+                        </label>
+
+                        <input type="password" id="password" name="password"
+                            placeholder="Enter your password"
+                            minlength="8" required
+                            class="w-full h-12 px-4 rounded bg-[#EFF4FF] text-sm focus:ring-[#755A26]">
+
+                        <p class="text-xs text-[#45474C] mt-2">
+                            Min. 8 characters,numerical cipher & luxury punctuation mark
+                        </p>
+
+                    </section>
+
+                    <section id="confirm">
+
+                        <label for="confirm" class="block text-sm font-semibold text-[#141C2B] mb-2">
+                            Confirm Password
+                        </label>
+
+                        <input type="password" id="confirm" name="confirmPassword"
+                            placeholder="Confirm your password"
+                            minlength="8" required
+                            class="w-full h-12 px-4 rounded bg-[#EFF4FF] text-sm focus:ring-[#755A26]">
+
+                    </section>
+
+                    <section id="agree">
+
+                        
+
+                            <input type="checkbox" id="terms" name="terms" required
+                                class="mt-1">
+
+                            <span class="text-xs text-[#45474C] ">
+                                I agree to the CityRide Master Terms of Service, Privacy
+                                <br>Policy, and Driver Qualification Standards (Age 25+).
+                            </span>
+
+                    
+
+                    </section>
+
+                    <section id="Receive">
+
+                        <label class="flex items-start gap-3">
+
+                            <input type="checkbox" name="Receive"
+                                class="mt-1">
+
+                            <span class="text-xs text-[#45474C] ">
+                                Receive curated invitations to new exotic fleet arrivals and
+                                <br>private track events.
+                            </span>
+
+                        </label>
+
+                    </section>
+
+                    <section id="create-account">
+
+                        <button type="submit"
+                            class="w-full h-12 rounded bg-[#FFDB9B] text-[#141C2B] font-semibold hover:bg-[#E5C283] ">
+                            Create Account →
+
+                        </button>
+
+                    </section>
+
+                </form>
+
+                <section id="signin" class="mt-7 pt-5">
+
+                    <p class="text-sm text-[#45474C]">
+                        Already have a CityRide account?
+                        <a href="login.html"
+                            class="font-semibold text-[#141C2B] underline hover:text-[#755A26]">
+                            Sign In
+                        </a>
+                    </p>
+
+                </section>
+
+            </section>
+
+
+            <!-- Right Side: Car Image -->
+
+            <section class="lg:col-span-7 relative min-h-[650px] lg:min-h-screen flex flex-col justify-between p-7 p-10   bg-[#141C2B]">
+
+                <img
+                    src="regpage.jpg"
+                    alt="Car"
+                    class="absolute inset-0 w-full h-full object-cover object-center">
+
+
+                <!-- Top Car Information -->
+
+                <section class="relative z-10 flex items-center justify-between">
+
+                    <section id="ASTON" class="flex items-center gap-2 px-3 py-2 rounded-full bg-[#141C2B]/70">
+
+                        <p class="text-xs font-bold text-white">
+                            ASTON MARTIN DB7 - PACIFIC TRIM
+                        </p>
+
+                    </section>
+
+                </section>
+
+
+                <!-- Center Text -->
+
+                <section class="relative z-10 my-auto py-12 max-w-lg">
+
+                    <section id="information">
+
+                        <p class="inline-block px-3 py-2 bg-[#755A26] text-white text-xs  rounded mb-5">
+                            CITYRIDE SANCTUARY
+                        </p>
+
+                        <h2 class=" text-4xl font-bold text-white">
+                            “Your Journey.<br>
+                            Your Rules.”
+                        </h2>
+
+                        <p class="text-sm  text-[#DBE2F8] mt-5 ">
+                            Engineered autonomy meets white-glove logistics. Take
+                            possession of flawless machinery anywhere along the
+                            western seaboard.
+                        </p>
+
+                    </section>
+
+                </section>
+                <!-- Bottom Cards -->
+
+                <section class="relative z-10  gap-3">
+
+                    <section id="Guaranteed"
+                        class="p-4 rounded bg-[#141C2B]/80 border border-white/10 ">
+
+                        <h3 class="text-sm font-bold text-white">
+                            Guaranteed Chassis
+                        </h3>
+
+                        <p class="text-xs text-[#DBE2F8] mt-2 leading-5">
+                            Exact VIN matching down
+                            <br>to interior bespoke stitch.
+                        </p>
+
+                    </section>
+
+                    <section id="Terminal"
+                        class="p-4 rounded bg-[#141C2B]/80 border border-white/10 ">
+
+                        <h3 class="text-sm font-bold text-white">
+                            Terminal Handover
+                        </h3>
+
+                        <p class="text-xs text-[#DBE2F8] mt-2 ">
+                            Tarmac-side or FBO
+                            <br>keyless transfer upon
+                            <br>landing.
+                        </p>
+
+                    </section>
+
+                    <section id="concierge"
+                        class="p-4 rounded bg-[#141C2B]/80 border border-white/10 ">
+
+                        <h3 class="text-sm font-bold text-white">
+                            24/7 Concierge
+                        </h3>
+
+                        <p class="text-xs text-[#DBE2F8] mt-2">
+                            Discreet private line to our
+                            <br>fleet operational desk.
+                        </p>
+
+                    </section>
+
+                </section>
+
+            </section>
+
         </section>
-            <form action="" method="post">
-                <section id="first">
-                    <label for="firstName">First Name</label>
-                    <br>
-                    <input type="text" id="firstName" name="firstName" placeholder="Mohammed" required >
-                            
-                </section>
 
-                <section id="last">
-                    <label for="lastName">Last Name</label>
-                    <br>
-                    <input type="text" id="lastName" name="lastName" placeholder="Vance" required >
-                </section>
-                <section id="email">
-                    <label for="email">Corporate or Personal Email </label>
-                    <br>
-                    <input type="email" id="email" name="email" placeholder="vancej07@gmail.com" required >
-                </section>
-                <section id="phone">
-                    <label for="countryCode">Mobile Phone Number</label>
-                    <br>
-                    <select id="countryCode" name="countryCode">
-                        <option value="+970">Palestine +970</option>
-                        <option value="+972">Israel +972</option>
-                    </select>
-                    <input type="tel" id="phone" name="phone" placeholder="5 ********" required >
-                    <br>
-                </section>
-                <section id="password">
-                    <br>
-                    <label for="password">Password</label>
-                    <input  type="password" id="password" name="password"  placeholder="Enter your password"  minlength="8" required >
-                    <p>Min. 8 characters,numerical cipher & luxury punctuation mark</p>
-                </section>
-                   
-                <section id="confirm">
-                    <label for="confirm"> Confirm Password </label>
-                    <br>
-                    <input type="password" id="confirm" name="confirmPassword"  placeholder="Confirm your password" minlength="8" required >
-                </section>
-
-                <section id="agree">
-                    <input type="checkbox" id="terms" name="terms" required >
-                    <label for="terms"> I agree to the CityRide Master Terms of Service, Privacy <br> 
-                        Policy, and Driver Qualification Standards (Age 25+). </label>
-                </section>
-
-                <section id="Receive">
-                    <input type="checkbox" id="receive" name="Receive" >
-                    <label for="marketing">Receive curated invitations to new exotic fleet arrivals and 
-                        <br>private track events. </label>
-                </section>
-
-                <section id="create-account">
-                    <button type="submit"> Create Account → </button>
-                </section>
-            </form>
-        </section>
-
-        <section id="signin">
-            <p>Already have a CityRide account? <a href="login.html">Sign In</a> </p>
-        </section>
-
-        <section id="ASTON">
-            <p>● ASTON MARTIN DB7 - PACIFIC TRIM</p>
-        </section>
-
-        <section id="information">
-            <p>CITYRIDE SANCTUARY</p>
-            <h2>“Your Journey.<br>
-             Your Rules.”</h2>
-            <p> Engineered autonomy meets white-glove logistics. Take
-                possession of flawless machinery anywhere along the
-                western seaboard.</p>
-        </section>
-
-        <section id="Guaranteed">
-            <h3>Guaranteed Chassis</h3>
-            <p> Exact VIN matching down <br>to interior bespoke stitch. </p>
-        </section>
-
-        <section id="Terminal">
-            <h3>Terminal Handover</h3>
-            <p> Tarmac-side or FBO <br> keyless transfer upon <br> landing. </p>
-        </section>
-
-        <section id="concierge">
-            <h3>24/7 Concierge</h3>
-            <p> Discreet private line to our <br> fleet operational desk.</p>
-        </section>
     </main>
+
 </body>
 </html>
