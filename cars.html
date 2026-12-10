@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,195 +5,1231 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Cars | CityRide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#101827",
+              gold: "#D6B477",
+              charcoal: "#202938",
+              slate: "#727B89",
+              canvas: "#F7F8FA",
+            },
+            fontFamily: {
+              heading: ["Manrope", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
 </head>
 
-<body>
-    
-<header>
-    <h2>CityRide</h2>
-    <nav>
-    <ul>
-     <li><a href="index.html">Home </a></li>
-    <li><a href="cars.html">Our Cars </a></li>
-    <li><a href="about.html">About Us </a></li>
-    <li><a href="contact.html">Contact </a></li>
-    </ul>
-    </nav>
-    <nav>
-    <ul>
-    <li><a href="login.html">Log In </a></li>
-    <li><a href="register.html">Sign Up</a></li>
-    <li><a href="booking.html">Book a Car -></a></li>
-    </ul>
-    </nav>
-</header>
-<hr>
-<main>
-<section>
-<nav>
-    <ul>
-     <li><a href="index.html">Home </a></li>
-    <li><a href="cars.html">Our Cars </a></li>
-    </ul>
-</nav>
-<p>FIND YOUR PERFECT RIDE</p>
-<h1>Explore Our Fleet</h1>
-<p>Explore our diverse collection of vehicles, from luxury and performance cars to electric, hybrid, economy, and spacious SUVs. Find the perfect car for your journey with CityRide.</p>
-<p>AVAILABLE NOW </p>
-<p>15  Vehicles</p>
-<p> DELIVERY RADIUS</p>
-<p> VIP Worldwide</p>
-</section>
+<body class="bg-canvas font-body text-primary">
+  <header class="sticky top-0 z-50 border-b border-charcoal bg-primary">
+    <nav class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-6 py-4 lg:px-12">
+      <a
+        href="index.html"
+        class="flex items-center font-heading text-2xl font-bold tracking-[0.12em] text-white"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 64 64"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="mr-3 h-10 w-10 rounded-full border border-gold p-1 text-gold"
+          aria-hidden="true"
+        >
+          <path d="M32 14H24C12 14 6 22 6 32S12 50 24 50H31" />
+          <path d="M27 40V14H44C60 14 60 34 44 34H27" />
+          <path d="M39 34L57 50" />
+          <path d="M15 40H20" />
+          <path d="M10 32H20" />
+        </svg>
 
-<hr>
+        City<span class="text-gold">Ride</span>
+      </a>
 
-<section>
-    <div>
-      <label for="car-search">Search Cars:</label>
-      <input type="text" placeholder="Search by model or make..." id="car-search" name="search">
+      <ul class="flex flex-wrap items-center gap-6 lg:gap-8">
+        <li>
+          <a
+            href="index.html"
+            class="text-sm font-semibold text-slate transition-colors hover:text-white"
+            >Home</a
+          >
+        </li>
+        <li>
+          <a
+            href="cars.html"
+            class="border-b-2 border-gold pb-1 text-sm font-semibold text-white"
+            >Our Cars</a
+          >
+        </li>
+        <li>
+          <a
+            href="about.html"
+            class="text-sm font-semibold text-slate transition-colors hover:text-white"
+            >About Us</a
+          >
+        </li>
+        <li>
+          <a
+            href="contact.html"
+            class="text-sm font-semibold text-slate transition-colors hover:text-white"
+            >Contact</a
+          >
+        </li>
+      </ul>
+
+      <ul class="flex flex-wrap items-center gap-5">
+        <li>
+          <a
+            href="#Sign_in"
+            class="text-sm font-semibold text-slate transition-colors hover:text-white"
+            >Sign in</a
+          >
+        </li>
+        <li>
+          <a
+            href="#Register"
+            class="text-sm font-semibold text-white transition-colors hover:text-gold"
+            >Register</a
+          >
+        </li>
+        <li>
+          <a
+            href="#Booking"
+            class="rounded bg-gold px-4 py-2 text-sm font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+            >Book a Car</a
+          >
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bg-primary px-6 py-8 text-white lg:px-12">
+      <div class="mx-auto max-w-[1440px]">
+        <nav class="mb-4">
+          <ul class="flex items-center gap-2 text-xs text-slate">
+            <li>
+              <a
+                href="index.html"
+                class="transition-colors hover:text-gold"
+              >
+                Home
+              </a>
+            </li>
+            <li>/</li>
+            <li>
+              <a
+                href="cars.html"
+                class="font-medium text-white transition-colors hover:text-gold"
+              >
+                Our Cars
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+              FIND YOUR PERFECT RIDE
+            </p>
+            <h1 class="mt-2 font-heading text-3xl font-bold text-white md:text-4xl">
+              Explore Our Fleet
+            </h1>
+            <p class="mt-3 max-w-2xl text-sm leading-6 text-slate">
+              Explore our diverse collection of vehicles, from luxury and performance cars to electric, hybrid, economy, and spacious SUVs. Find the perfect car for your journey with CityRide.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <div class="rounded-lg border border-charcoal bg-charcoal px-5 py-3">
+              <p class="text-xs font-semibold uppercase text-slate">
+                AVAILABLE NOW
+              </p>
+              <p class="mt-1 font-heading text-lg font-bold text-white">
+                15 Vehicles
+              </p>
+            </div>
+
+            <div class="rounded-lg border border-charcoal bg-charcoal px-5 py-3">
+              <p class="text-xs font-semibold uppercase text-slate">
+                DELIVERY RADIUS
+              </p>
+              <p class="mt-1 font-heading text-lg font-bold text-gold">
+                VIP Worldwide
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="mx-auto max-w-[1440px] px-6 lg:px-12">
+      <section class="mt-6 flex flex-col justify-between gap-4 rounded-xl border border-gray-200 bg-white p-4 xl:flex-row xl:items-center">
+        <div class="w-full xl:w-72">
+          <label for="car-search" class="sr-only">Search Cars:</label>
+          <input
+            type="text"
+            placeholder="Search by model or make..."
+            id="car-search"
+            name="search"
+            class="w-full rounded-lg border border-gray-200 bg-canvas px-4 py-2.5 text-sm text-primary placeholder:text-slate focus:border-gold focus:bg-white focus:outline-none"
+          >
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            class="rounded-full bg-primary px-4 py-2 text-xs font-semibold text-white transition-colors"
+          >
+            All Cars
+          </button>
+          <button
+            type="button"
+            class="rounded-full border border-gray-200 bg-canvas px-4 py-2 text-xs font-medium text-charcoal transition-colors hover:border-primary hover:text-primary"
+          >
+            Luxury &amp; Premium Cars
+          </button>
+          <button
+            type="button"
+            class="rounded-full border border-gray-200 bg-canvas px-4 py-2 text-xs font-medium text-charcoal transition-colors hover:border-primary hover:text-primary"
+          >
+            Performance Cars
+          </button>
+          <button
+            type="button"
+            class="rounded-full border border-gray-200 bg-canvas px-4 py-2 text-xs font-medium text-charcoal transition-colors hover:border-primary hover:text-primary"
+          >
+            Electric &amp; Hybrid Cars
+          </button>
+          <button
+            type="button"
+            class="rounded-full border border-gray-200 bg-canvas px-4 py-2 text-xs font-medium text-charcoal transition-colors hover:border-primary hover:text-primary"
+          >
+            Economy Cars
+          </button>
+          <button
+            type="button"
+            class="rounded-full border border-gray-200 bg-canvas px-4 py-2 text-xs font-medium text-charcoal transition-colors hover:border-primary hover:text-primary"
+          >
+            SUVs &amp; Minivans
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <label
+            for="sort"
+            class="text-xs font-semibold text-slate"
+          >
+            Sort By:
+          </label>
+          <select
+            id="sort"
+            name="sort"
+            class="rounded-lg border border-gray-200 bg-canvas px-3.5 py-2 text-xs font-semibold text-primary focus:border-gold focus:bg-white focus:outline-none"
+          >
+            <option value="featured">Featured Collection</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="newest">Newest First</option>
+          </select>
+        </div>
+      </section>
+
+      <div class="mt-8 flex flex-col items-start gap-8 lg:flex-row">
+        <aside class="w-full rounded-xl border border-gray-200 bg-white p-6 lg:w-80">
+          <div class="mb-6 flex items-center justify-between">
+            <h2 class="font-heading font-bold text-primary">Filter Fleet</h2>
+            <button type="button" class="text-xs font-semibold text-slate transition-colors hover:text-primary">Reset All</button>
+          </div>
+
+          <h3 class="mb-4 text-xs font-semibold uppercase text-primary">Vehicle Type</h3>
+          <div class="mb-6 space-y-3">
+            <label class="flex items-center gap-3 text-sm text-charcoal"><input type="checkbox">Luxury &amp; Premium</label>
+            <label class="flex items-center gap-3 text-sm text-charcoal"><input type="checkbox">Performance</label>
+            <label class="flex items-center gap-3 text-sm text-charcoal"><input type="checkbox">Electric &amp; Hybrid</label>
+            <label class="flex items-center gap-3 text-sm text-charcoal"><input type="checkbox">Economy</label>
+            <label class="flex items-center gap-3 text-sm text-charcoal"><input type="checkbox">SUVs &amp; Minivans</label>
+          </div>
+
+          <h3 class="mb-4 text-xs font-semibold uppercase text-primary">Transmission</h3>
+          <div class="mb-6 space-y-3">
+            <label class="flex items-center gap-3 text-sm text-charcoal"><input type="checkbox">Automatic</label>
+            <label class="flex items-center gap-3 text-sm text-charcoal"><input type="checkbox">Manual</label>
+          </div>
+
+          <h3 class="mb-4 text-xs font-semibold uppercase text-primary">Drivetrain &amp; Engine</h3>
+          <div class="mb-6 space-y-3">
+            <label class="flex items-center gap-3 text-sm text-charcoal"><input type="checkbox">Petrol</label>
+            <label class="flex items-center gap-3 text-sm text-charcoal"><input type="checkbox">Diesel</label>
+            <label class="flex items-center gap-3 text-sm text-charcoal"><input type="checkbox">Hybrid</label>
+            <label class="flex items-center gap-3 text-sm text-charcoal"><input type="checkbox">Electric</label>
+          </div>
+
+          <div class="mb-6">
+            <div class="mb-3 flex items-center justify-between text-xs">
+              <label for="price" class="font-semibold uppercase text-primary">Daily Rate Limit</label>
+              <span class="font-semibold text-gold">$2,500 / day</span>
+            </div>
+
+            <input type="range" id="price" name="price" max="2500" min="500" value="2500" class="w-full cursor-pointer">
+            <div class="mt-2 flex items-center justify-between text-xs text-slate">
+              <span>$500</span>
+              <span>$1,500</span>
+              <span>$2,500+</span>
+            </div>
+          </div>
+
+          <div class="mb-6">
+            <h3 class="mb-4 text-xs font-semibold uppercase text-primary">Seating Capacity</h3>
+            <div class="flex gap-2">
+              <button type="button" class="flex-1 rounded-lg border border-gray-200 bg-canvas px-2 py-2 text-xs font-medium text-charcoal transition-colors hover:bg-primary hover:text-white">2 Seats</button>
+              <button type="button" class="flex-1 rounded-lg border border-gray-200 bg-canvas px-2 py-2 text-xs font-medium text-charcoal transition-colors hover:bg-primary hover:text-white">4 Seats</button>
+              <button type="button" class="flex-1 rounded-lg border border-gray-200 bg-canvas px-2 py-2 text-xs font-medium text-charcoal transition-colors hover:bg-primary hover:text-white">5+ Seats</button>
+            </div>
+          </div>
+
+          <div class="rounded-xl border border-gold/40 bg-canvas p-4">
+            <h3 class="font-heading text-sm font-bold text-primary">VIP Concierge</h3>
+            <p class="mt-1.5 text-xs leading-6 text-slate">Need a rare configuration, bespoke track package, or multi-city cross-delivery?</p>
+            <a href="contact.html" class="mt-3 inline-block text-xs font-semibold text-primary transition-colors hover:text-gold">Speak with Fleet Master &rarr;</a>
+          </div>
+        </aside>
+
+        <div class="w-full flex-1">
+          <section id="car-list" class="flex flex-wrap gap-6">
+            <div id="porsche" data-category="performance" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/porsche-general.jpg"
+                  alt="Porsche 911 GT3"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    PERFORMANCE
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Porsche 911 GT3
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    A high-performance sports car engineered for precision, speed, and an unforgettable driving experience.
+                  </p>
+
+                  <div class="mt-4 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>502 HP | 3.2s | RWD</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $1,500 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="ferrari" data-category="performance" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/ferari-general.jpg"
+                  alt="Ferrari 296 GTB"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    EXOTIC SUPERCAR
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Ferrari 296 GTB
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    Electrified mid-rear engine architecture delivering an exhilarating 819 horsepower with instant hybrid acceleration.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>819 HP | 2.9s | MID-ENG</p>
+                    <p>V6 HYBRID | 0–60 MPH | RWD</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $1,200 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="bmw" data-category="luxury" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/bmw-general.jpg"
+                  alt="BMW 7 Series"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    LUXURY SEDAN
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    BMW 7 Series
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    A refined luxury sedan combining elegant design, exceptional comfort, and advanced technology for a premium driving experience.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>394 HP | 5.2s | RWD</p>
+                    <p>6-CYLINDER | 0–60 MPH | 8-SPEED AUTO</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $850 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="tesla" data-category="electric" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/tesla-general.jpg"
+                  alt="Tesla Model S"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    ELECTRIC LUXURY
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Tesla Model S
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    An all-electric luxury sedan delivering instant acceleration, advanced technology, and an exceptionally smooth driving experience.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>670 HP | 3.1s | AWD</p>
+                    <p>DUAL MOTOR | 0–60 MPH | ELECTRIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $700 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="mercedes-amg" data-category="performance" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/mercedes-amg-general.jpg"
+                  alt="Mercedes AMG GT"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    SPORTS CAR
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Mercedes-AMG GT
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    A powerful sports car combining striking design, dynamic handling, and thrilling performance.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>523 HP | 3.1s | RWD</p>
+                    <p>V8 BITURBO | 0–60 MPH | AUTOMATIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $1,300 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="audi-r8" data-category="performance" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/audi-r8-general.jpg"
+                  alt="Audi R8"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    EXOTIC PERFORMANCE
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Audi R8
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    A breathtaking supercar featuring a naturally aspirated V10 engine and exceptional road performance.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>602 HP | 3.2s | AWD</p>
+                    <p>V10 ENGINE | 0–60 MPH | AUTOMATIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $1,400 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="range-rover" data-category="suv" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/range-rover-general.jpg"
+                  alt="Range Rover Sport"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    LUXURY SUV
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Range Rover Sport
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    A premium SUV offering refined comfort, confident performance, and outstanding versatility.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>395 HP | 5.7s | AWD</p>
+                    <p>6-CYLINDER | 0–60 MPH | AUTOMATIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $950 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="lamborghini" data-category="performance" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/lamborghini-general.jpg"
+                  alt="Lamborghini Huracan"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    EXOTIC SUPERCAR
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Lamborghini Huracan
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    An iconic supercar delivering aggressive styling, incredible power, and an exciting driving experience.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>631 HP | 2.9s | AWD</p>
+                    <p>V10 ENGINE | 0–60 MPH | AUTOMATIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $1,600 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="toyota-camry" data-category="economy" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/toyota-camry-general.jpg"
+                  alt="Toyota Camry"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    COMFORT SEDAN
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Toyota Camry
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    A comfortable and reliable sedan designed for smooth everyday driving and long journeys.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>225 HP | 7.5s | FWD</p>
+                    <p>4-CYLINDER | AUTOMATIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $120 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="hyundai-elantra" data-category="economy" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/hyundai-elantra-general.jpg"
+                  alt="Hyundai Elantra"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    ECONOMY SEDAN
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Hyundai Elantra
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    A modern and practical sedan offering excellent comfort and convenience for daily travel.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>147 HP | 8.5s | FWD</p>
+                    <p>4-CYLINDER | AUTOMATIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $90 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="kia-sportage" data-category="suv" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/kia-sportage-general.jpg"
+                  alt="Kia Sportage"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    COMPACT SUV
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Kia Sportage
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    A versatile SUV offering spacious seating, modern technology, and everyday practicality.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>187 HP | 8.8s | FWD</p>
+                    <p>4-CYLINDER | AUTOMATIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $150 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="jeep-wrangler" data-category="suv" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/jeep-wrangler-general.jpg"
+                  alt="Jeep Wrangler"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    OFF-ROAD SUV
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Jeep Wrangler
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    Built for adventure, the Wrangler combines rugged capability with a distinctive design.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>285 HP | 6.8s | 4WD</p>
+                    <p>V6 ENGINE | AUTOMATIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $180 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="bmw-x5" data-category="suv" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/bmw-x5-general.jpg"
+                  alt="BMW X5"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    PREMIUM SUV
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    BMW X5
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    A sophisticated SUV combining powerful performance, spacious comfort, and premium technology.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>375 HP | 5.3s | AWD</p>
+                    <p>6-CYLINDER | AUTOMATIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $500 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="mercedes-gle" data-category="suv" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/mercedes-gle-general.jpg"
+                  alt="Mercedes-Benz GLE"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    LUXURY SUV
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Mercedes-Benz GLE
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    A luxurious SUV offering elegant styling, advanced safety features, and a comfortable interior.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>255 HP | 7.1s | AWD</p>
+                    <p>4-CYLINDER | AUTOMATIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $450 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div id="toyota-corolla" data-category="economy" class="flex w-full flex-col justify-between overflow-hidden rounded-xl border border-gray-200 bg-white transition-colors hover:border-gold md:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]">
+              <div>
+                <img
+                  src="cars images/toyota-corolla-general.jpg"
+                  alt="Toyota Corolla"
+                  class="h-48 w-full object-cover"
+                />
+
+                <div class="p-5">
+                  <p class="text-xs font-bold uppercase text-gold">
+                    ECONOMY
+                  </p>
+
+                  <h2 class="mt-1 font-heading text-lg font-bold text-primary">
+                    Toyota Corolla
+                  </h2>
+
+                  <p class="mt-2 text-xs leading-6 text-slate">
+                    An efficient and dependable sedan offering a smooth ride and practical everyday comfort.
+                  </p>
+
+                  <div class="mt-4 space-y-1 border-y border-gray-100 py-2.5 text-xs font-semibold text-charcoal">
+                    <p>169 HP | 8.2s | FWD</p>
+                    <p>4-CYLINDER | AUTOMATIC</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-5 pb-5 pt-1">
+                <p class="font-heading text-base font-bold text-primary">
+                  Starting from $80 / day
+                </p>
+
+                <div class="mt-4 flex items-center justify-between gap-3">
+                  <a
+                    href="car-details.html"
+                    class="flex-1 rounded-lg bg-primary px-4 py-2 text-center text-xs font-semibold text-white transition-colors hover:bg-charcoal"
+                  >
+                    View Details &rarr;
+                  </a>
+
+                  <a
+                    href="booking.html"
+                    class="flex-1 rounded-lg bg-gold px-4 py-2 text-center text-xs font-semibold text-primary transition-colors hover:bg-[#C7A260]"
+                  >
+                    Book Now
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="mt-8 flex flex-col items-center justify-between gap-4 border-t border-gray-200 pt-6 sm:flex-row">
+            <p class="text-xs font-medium text-slate">
+              Showing <span class="font-bold text-primary">1–6</span> of
+              <span class="font-bold text-primary">15</span> vehicles
+            </p>
+
+            <nav aria-label="Car pages" class="flex items-center gap-2">
+              <button
+                type="button"
+                class="flex h-9 w-9 items-center justify-center rounded-lg border border-gray-200 bg-white text-xs font-semibold text-slate transition-colors hover:border-primary hover:text-primary"
+              >
+                &larr;
+              </button>
+
+              <button
+                type="button"
+                class="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-xs font-bold text-white"
+              >
+                1
+              </button>
+
+              <button
+                type="button"
+                class="flex h-9 w-9 items-center justify-center rounded-lg border border-gray-200 bg-white text-xs font-semibold text-charcoal transition-colors hover:border-primary hover:text-primary"
+              >
+                2
+              </button>
+
+              <button
+                type="button"
+                class="flex h-9 w-9 items-center justify-center rounded-lg border border-gray-200 bg-white text-xs font-semibold text-charcoal transition-colors hover:border-primary hover:text-primary"
+              >
+                3
+              </button>
+
+              <button
+                type="button"
+                class="flex h-9 w-9 items-center justify-center rounded-lg border border-gray-200 bg-white text-xs font-semibold text-slate transition-colors hover:border-primary hover:text-primary"
+              >
+                &rarr;
+              </button>
+            </nav>
+          </div>
+        </div>
+      </div>
     </div>
-    <div>
-      <button type="button">All Cars</button>
-      <button type="button">Luxury & Premium Cars</button>
-      <button type="button">Performance Cars</button>
-      <button type="button">Electric & Hybrid Cars</button>
-      <button type="button">Economy Cars</button>
-      <button type="button">SUVs & Minivans</button>
-   </div>
-   <div>
-     <label for="sort">Sort By:</label>
 
-     <select id="sort" name="sort">
-       <option value="featured">Featured Collection</option>
-       <option value="low">Price: Low to High</option>
-       <option value="high">Price: High to Low</option>
-       <option value="newest">Newest First</option>
-     </select>
-   </div>
-</section>
-<hr>
+    <section class="mt-16 border-t border-gray-200 bg-white">
+      <div class="mx-auto flex max-w-[1440px] flex-col gap-6 px-6 py-12 md:flex-row lg:px-12">
+        <div class="flex-1 rounded-xl border border-gray-200 bg-canvas p-6">
+          <h3 class="font-heading text-base font-bold text-primary">
+            Tarmac Meet &amp; Greet
+          </h3>
+          <p class="mt-2 text-xs leading-6 text-slate">
+            Direct handoff at private FBO airport ramps. Vehicle positioned steps away from your aircraft stairs.
+          </p>
+        </div>
 
-<aside>
-    <h2>Filter Fleet</h2>
-    <button type="button">Reset All</button>
-    <h3>Vehicle Type</h3>
-    <label><input type="checkbox">Luxury & Premium</label>
-    <label><input type="checkbox">Performance</label>
-    <label><input type="checkbox">Electric & Hybrid</label>
-    <label><input type="checkbox">Economy</label>
-    <label><input type="checkbox">SUVs & Minivans</label>
-    <h3>Transmission</h3>
-    <label><input type="checkbox">Automatic</label>
-    <label><input type="checkbox">Manual</label>
-    <h3>Drivetrain & Engine</h3>
-    <label><input type="checkbox">Petrol</label>
-    <label><input type="checkbox">Diesel</label>
-    <label><input type="checkbox">Hybrid</label>
-    <label><input type="checkbox">Electric</label>
-    <br>
-    <label for="price">Daily Rate Limit</label>
-    <span>$2,500 / day</span>
-    <br>
-    <input type="range" id="price" name="price" max="2500" min="500" value="2500">
-    <br>
-    <span>$500</span>
-    <span>$1,500</span>
-    <span>$2,500+</span>
-    <h3>Seating Capacity</h3>
-    <button type="button">2 Seats</button>
-    <button type="button">4 Seats</button>
-    <button type="button">5+ Seats</button>
+        <div class="flex-1 rounded-xl border border-gray-200 bg-canvas p-6">
+          <h3 class="font-heading text-base font-bold text-primary">
+            Frictionless Check-In
+          </h3>
+          <p class="mt-2 text-xs leading-6 text-slate">
+            Enjoy a seamless rental experience with quick check-in and a smooth vehicle handover.
+          </p>
+        </div>
 
+        <div class="flex-1 rounded-xl border border-gray-200 bg-canvas p-6">
+          <h3 class="font-heading text-base font-bold text-primary">
+            Full Mechanical Escort
+          </h3>
+          <p class="mt-2 text-xs leading-6 text-slate">
+            Dedicated technical support and vehicle assistance throughout your rental experience.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <div>
-      <h3>VIP Concierge</h3>
-      <p>Need a rare configuration, bespoke track package, or multi-city cross-delivery?</p>
-      <a href="contact.html">Speak with Fleet Master &rarr;</a>
+  <footer class="border-t border-charcoal bg-primary px-6 py-12 text-white">
+    <div class="mx-auto max-w-[1440px]">
+      <div class="flex flex-col justify-between gap-8 lg:flex-row">
+        <div class="lg:w-1/4">
+          <h2 class="mb-4 text-3xl font-bold text-white">
+            City<span class="text-gold">Ride</span>
+          </h2>
+          <p class="text-sm leading-6 text-slate">
+            Experience premium car rentals with comfort, style, and exceptional service.
+          </p>
+        </div>
+
+        <div class="lg:w-1/4">
+          <h3 class="mb-4 text-xl font-bold text-white">Quick Links</h3>
+          <nav>
+            <ul class="space-y-2 text-sm text-slate">
+              <li>
+                <a href="index.html" class="transition-colors hover:text-white">Home</a>
+              </li>
+              <li>
+                <a href="cars.html" class="transition-colors hover:text-white">Our Cars</a>
+              </li>
+              <li>
+                <a href="about.html" class="transition-colors hover:text-white">About Us</a>
+              </li>
+              <li>
+                <a href="contact.html" class="transition-colors hover:text-white">Contact</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="lg:w-1/4">
+          <h3 class="mb-4 text-xl font-bold text-white">Fleet Categories</h3>
+          <ul class="space-y-2 text-sm text-slate">
+            <li class="transition-colors hover:text-white">Luxury &amp; Premium</li>
+            <li class="transition-colors hover:text-white">Performance</li>
+            <li class="transition-colors hover:text-white">Electric &amp; Hybrid</li>
+            <li class="transition-colors hover:text-white">Economy</li>
+            <li class="transition-colors hover:text-white">SUVs &amp; Minivans</li>
+          </ul>
+        </div>
+
+        <div class="space-y-4 lg:w-1/4">
+          <h3 class="text-xl font-bold text-white">Contact &amp; Concierge</h3>
+          <div>
+            <p class="text-base font-semibold text-white">Phone: +970 599 564</p>
+            <p class="text-sm text-slate">24/7 Customer Support</p>
+          </div>
+          <div>
+            <p class="text-base font-semibold text-white">Email: info@cityride.com</p>
+            <p class="text-sm text-slate">Direct Reservation Desk</p>
+          </div>
+          <div>
+            <p class="text-base font-semibold text-white">Address: Nablus, Palestine</p>
+            <p class="text-sm text-slate">CityRide Main Office</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-col justify-between gap-4 border-t border-charcoal pt-6 md:flex-row md:items-center">
+        <p class="text-sm text-slate">
+          &copy; 2026 CityRide. All rights reserved.
+        </p>
+
+        <nav aria-label="Legal Links" class="flex flex-wrap gap-6 text-sm text-slate">
+          <a href="terms_and_conditions.html" class="transition-colors hover:text-white">Terms &amp; Conditions</a>
+          <a href="#" class="transition-colors hover:text-white">Privacy Policy</a>
+          <a href="#" class="transition-colors hover:text-white">Rental Agreement</a>
+          <a href="#" class="transition-colors hover:text-white">Security</a>
+        </nav>
+      </div>
     </div>
-</aside>
-<hr>
-<section id="car-list">
-
-    <!-- carssss -->
-
-</section>
-<hr>
-<nav aria-label="Car pages">
-    <p>Showing 1–6 of 15 vehicles</p>
-    <button type="button">&lt;</button>
-    <button type="button">1</button>
-    <button type="button">2</button>
-    <button type="button">3</button>
-    <button type="button">&gt;</button>
-</nav>
-
-<hr>
-<section>
-  <div>
-    <h3>Tarmac Meet & Greet</h3>
-    <p>Direct handoff at private FBO airport ramps. Vehicle positioned steps away from your aircraft stairs.</p>
-  </div>
-  <div>
-    <h3>Frictionless Check-In</h3>
-    <p>Enjoy a seamless rental experience with quick check-in and a smooth vehicle handover.</p>
-  </div>
-  <div>
-    <h3>Full Mechanical Escort</h3>
-    <p>Dedicated technical support and vehicle assistance throughout your rental experience.</p>
-  </div>
-</section>
-
-</main>
-
-
-<footer>
-<hr>
-<h2>CityRide</h2>
-<p>Experience premium car rentals with comfort, style, and exceptional service.</p>
-<h3>Quick Links</h3>
-  <nav>
-    <ul>
-     <li><a href="index.html">Home </a></li>
-     <li><a href="cars.html">Our Cars </a></li>
-     <li><a href="about.html">About Us </a></li>
-     <li><a href="contact.html">Contact </a></li>
-    </ul>
-  </nav>
-<h3>Fleet Categories</h3>
-    <ul>
-    <li>Luxury & Premium</li>
-    <li>Performance</li>
-    <li>Electric & Hybrid</li>
-    <li>Economy</li>
-    <li>SUVs & Minivans</li>
-    </ul>
-<h3>Contact & Concierge</h3>
-   <div>
-     <p>Phone:+970 599 564</p>
-     <p>24/7 Customer Support</p>
-   </div>
-   <div>
-    <p>Email: info@cityride.com</p>
-    <p>Direct Reservation Desk</p>
-   </div>
-   <div>
-    <p>Address: Nablus, Palestine</p>
-    <p>CityRide Main Office</p>
-   </div>
-
-<hr>
-<div>
-    <p>&copy; 2026 CityRide. All rights reserved.</p>
-
-    <nav aria-label="Legal Links">
-        <a href="#">Terms & Conditions</a>
-        <a href="#">Privacy Policy</a>
-        <a href="#">Rental Agreement</a>
-        <a href="#">Security</a>
-    </nav>
-</div>
-</footer>
-
+  </footer>
 </body>
 
 </html>
