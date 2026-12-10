@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -32,8 +32,8 @@
 
             <ul class="flex flex-wrap items-center gap-3 text-sm">
                 <li><a href="#Sign_in" data-unavailable class="text-slate-300 transition-colors duration-300 hover:text-white">Sign in</a></li>
-                <li><a href="#Register" data-unavailable class="inline-block border border-slate-600 rounded px-4 py-2 transition-colors duration-300 hover:border-[#D9AE63] hover:text-[#D9AE63]">Register</a></li>
-                <li><a href="#Booking" class="flex items-center gap-2 rounded bg-[#D9AE63] px-4 py-2 font-semibold text-slate-900 transition-all duration-300 hover:bg-amber-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95">Book a Car <i data-lucide="arrow-right" class="w-4 h-4"></i></a></li>
+                <li><a href="#Register" data-unavailable class="transition-colors duration-300 hover:text-[#D9AE63]">Register</a></li>
+                <li><a href="#Booking" class="flex items-center gap-2 rounded bg-[#D9AE63] px-4 py-2 font-semibold text-slate-900 transition-all duration-300 hover:bg-amber-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95">Book a Car </a></li>
             </ul>
         </nav>
         <p id="navMessage" class="hidden max-w-7xl mx-auto px-5 pb-3 text-xs text-amber-200" role="status"></p>
@@ -465,7 +465,6 @@
     
 <!-- js-->
 
-  
 <script>
 
     const bookingForm = document.getElementById("bookingForm");
@@ -767,13 +766,42 @@
 
         event.preventDefault();
 
-        if (rentalDays() === 0) {
+        const days = rentalDays();
+
+        if (days === 0) {
             returnDate.reportValidity();
             return;
         }
 
-        showMessage("bookingMessage",
-            "Your booking details are valid. This is a demo; a backend is needed to submit and confirm the reservation.");
+        const details = new URLSearchParams();
+
+        details.set("days", days);
+        details.set("rate", dailyRate());
+        details.set("premium", premium.checked);
+        details.set("extraDriver", extraDriver.checked);
+        details.set("exampleRate", !(selectedCar() && validPrice));
+
+        details.set("category", selectedText(vehicle));
+        details.set("pickup", selectedText(pickup));
+        details.set("pickupDate", dateText(pickupDate, pickupTime));
+        details.set("returnDate", dateText(returnDate, returnTime));
+
+        if (returnLocation.value === "Same") {
+            details.set("returnLocation", selectedText(pickup));
+        } else {
+            details.set("returnLocation", selectedText(returnLocation));
+        }
+
+        if (selectedCar()) {
+            details.set("car", carName);
+            details.set("image", carPhoto || "");
+            details.set("model", carModel || "");
+            details.set("power", carPower || "");
+            details.set("acceleration", carAcceleration || "");
+            details.set("engine", carEngine || "");
+        }
+
+        window.location.href = "booking-confirmation.html?" + details.toString();
     });
 
     // Contact form
@@ -813,12 +841,11 @@
     updateSummary();
 
 </script>
-
-    </script>
     <script src="https://unpkg.com/lucide@latest"></script>
     
     <script>
     lucide.createIcons();
 </script>
+
 </body>
 </html>
