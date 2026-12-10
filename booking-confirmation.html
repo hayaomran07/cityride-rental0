@@ -1,196 +1,416 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CityRide | Booking Confirmation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" rel="stylesheet">
 </head>
-<body>
-    <header id="home">
-        <nav aria-label="Main Navigation">
-            <h2>◆ CityRide</h2>
 
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#cars">Our Cars</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#contact">Contact</a></li>
+<body class="bg-[#F7F8FA] text-[#101827] font-[Inter,Arial,sans-serif]">
+    <header id="home" class="bg-[#101827] text-white border-b border-[#202938]">
+        <nav aria-label="Main Navigation" class="max-w-7xl mx-auto px-5 py-4 flex flex-wrap items-center justify-between gap-5">
+            <a href="#home" class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-full border border-[#D6B477] text-[#D6B477] flex items-center justify-center">
+                    <i data-lucide="car-front" class="w-6 h-6"></i>
+                </span>
+                <h2 class="text-2xl font-semibold font-[Manrope,Arial,sans-serif] tracking-widest">City<span class="text-[#D6B477]">Ride</span></h2>
+            </a>
+
+            <ul class="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-[#727B89]">
+                <li><a href="#home" class="relative inline-block pb-1 transition-colors duration-300 hover:text-white after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:bg-[#D6B477] after:origin-center after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 focus-visible:after:scale-x-100">Home</a></li>
+                <li><a href="#cars" class="relative inline-block pb-1 transition-colors duration-300 hover:text-white after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:bg-[#D6B477] after:origin-center after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 focus-visible:after:scale-x-100">Our Cars</a></li>
+                <li><a href="#about" class="relative inline-block pb-1 transition-colors duration-300 hover:text-white after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:bg-[#D6B477] after:origin-center after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 focus-visible:after:scale-x-100">About Us</a></li>
+                <li><a href="#contact" class="relative inline-block pb-1 transition-colors duration-300 hover:text-white after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:bg-[#D6B477] after:origin-center after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 focus-visible:after:scale-x-100">Contact</a></li>
             </ul>
 
-            <button type="button">Sign In</button>
-            <button type="button">Register</button>
-            <button type="button">Book a Car →</button>
+            <div class="flex flex-wrap items-center gap-6 text-sm">
+                <button type="button" class="whitespace-nowrap font-semibold text-[#727B89] transition-all duration-300 hover:text-white active:scale-95">Sign In</button>
+                <button type="button" class="whitespace-nowrap font-semibold text-white transition-all duration-300 hover:text-[#D6B477] active:scale-95">Register</button>
+                <button type="button" class="whitespace-nowrap rounded bg-[#D6B477] px-4 py-2 font-semibold text-[#101827] transition-all duration-150 hover:bg-[#C7A260] active:scale-95">Book a Car</button>
+            </div>
         </nav>
-        <hr>
     </header>
 
-    <p>Home / Booking / <strong>Confirmation</strong></p>
+    <div class="bg-[#EFF4FF]">
+        <p class="max-w-7xl mx-auto px-5 py-5 text-sm text-[#45474C]">Home / Booking / <strong class="text-[#101827]">Confirmation</strong></p>
+    </div>
 
-    <main>
+    <main class="max-w-7xl mx-auto px-5 py-10">
+
         <!-- confirmation Message -->
-        <section>
-            <p>✓ IN REVIEW</p>
-            <h1>Your Booking Request Has Been Received.</h1>
-            <p>
-                Thank you for choosing CityRide. Our team will review the request
-                before a reservation can be confirmed.
-            </p>
 
-            <h2>Customer Support</h2>
-            <p>Phone: +970 599 564</p>
-            <p>Available 24/7</p>
+        <section class="rounded-lg border border-gray-200 bg-white p-6 md:p-9 flex flex-wrap items-center justify-between gap-6">
+            <div class="flex flex-1 items-start md:items-center gap-4 min-w-0">
+                <span class="shrink-0 rounded-xl bg-[#101827] text-[#D6B477] w-12 h-12 md:w-16 md:h-16 flex items-center justify-center">
+                    <i data-lucide="check" class="w-7 h-7"></i>
+                </span>
+                <div>
+                    <p class="inline-block rounded bg-[#FFDB9B]/40 px-2 py-1 text-xs font-semibold tracking-wider text-[#755A26]">✓ IN REVIEW</p>
+                    <h1 class="mt-2 text-2xl md:text-3xl font-bold font-[Manrope,Arial,sans-serif] tracking-tight">Your Booking Request Has Been Received.</h1>
+                    <p class="mt-2 text-sm leading-relaxed text-[#45474C]">
+                        Thank you for choosing CityRide. Our team will review the request
+                        before a reservation can be confirmed.
+                    </p>
+                </div>
+            </div>
+            <div class="w-full lg:w-auto rounded bg-[#EFF4FF] px-6 py-5 text-center">
+                <h2 class="text-xs font-semibold uppercase tracking-wider text-[#45474C]">Customer Support</h2>
+                <p class="mt-2 flex items-center justify-center gap-2 font-semibold"><i data-lucide="phone" class="w-4 h-4 text-[#755A26]"></i> Phone: +970 599 564</p>
+                <p class="mt-2 text-xs text-[#727B89]">Available 24/7</p>
+            </div>
         </section>
 
-        <hr>
+        <div class="mt-8 grid gap-6 lg:grid-cols-5 items-start">
+            <div class="lg:col-span-3 space-y-6 min-w-0">
 
-        <!-- Selected Car -->
-        <section id="cars">
-            <h2>Your Selected Rental Car</h2>
-            <img
-                src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
-                alt="Premium rental car"
-                width="550"
-            >
-            <p>CITYRIDE RENTAL</p>
-            <p>Vehicle details will be confirmed by CityRide.</p>
+                <!-- Selected Car -->
+                <section id="cars" class="overflow-hidden rounded-lg border border-gray-200 bg-white">
+                    <div class="relative bg-[#101827] text-white min-h-[256px] md:min-h-[384px]">
+                        <img
+                            id="carImage"
+                            alt="Premium rental car"
+                            class="hidden w-full h-64 md:h-96 object-cover">
+                            
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5">
+                            <p id="carCategory" class="text-xs font-semibold tracking-wider text-[#D6B477]">CITYRIDE RENTAL</p>
+                            <h2 id="carName" class="mt-1 text-2xl font-bold font-[Manrope,Arial,sans-serif]">Your Selected Rental Car</h2>
+                            <p id="carModel" class="mt-1 text-sm text-white/80">Vehicle details will be confirmed by CityRide.</p>
+                            <p id="carRate" class="mt-2 text-sm font-semibold text-[#D6B477]"></p>
+                        </div>
+                    </div>
 
-            <h3>Included with Your Rental</h3>
-            <ul>
-                <li>Customer support</li>
-                <li>Flexible pickup and return options</li>
-                <li>Standard coverage</li>
-                <li>Vehicle assistance</li>
-            </ul>
-        </section>
+                    <div id="carSpecs" class="hidden grid grid-cols-3 gap-2 bg-[#EFF4FF] p-4 text-center">
+                        <div class="bg-white rounded p-3">
+                            <p class="text-xs font-semibold text-[#727B89]">POWER</p>
+                            <p id="carPower" class="mt-1 font-semibold">&mdash;</p>
+                        </div>
+                        <div class="bg-white rounded p-3">
+                            <p class="text-xs font-semibold text-[#727B89]">0-60 MPH</p>
+                            <p id="carAcceleration" class="mt-1 font-semibold">&mdash;</p>
+                        </div>
+                        <div class="bg-white rounded p-3">
+                            <p class="text-xs font-semibold text-[#727B89]">ENGINE</p>
+                            <p id="carEngine" class="mt-1 font-semibold">&mdash;</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider">Included with Your Rental</h3>
+                        <ul class="grid sm:grid-cols-2 gap-3 text-sm text-[#45474C]">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 shrink-0 text-[#755A26]"></i> Customer support</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 shrink-0 text-[#755A26]"></i> Flexible pickup and return options</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 shrink-0 text-[#755A26]"></i> Standard coverage</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 shrink-0 text-[#755A26]"></i> Vehicle assistance</li>
+                        </ul>
+                    </div>
+                </section>
 
-        <hr>
-        <!-- Steps -->
-        <section>
-            <h2>Next Steps</h2>
+                <!-- Steps -->
+                <section class="rounded-lg border border-gray-200 bg-white p-6">
+                    <h2 class="mb-5 text-xl font-semibold font-[Manrope,Arial,sans-serif]">Next Steps</h2>
+                    <div class="ml-2 border-l-2 border-[#DAE3F3] pl-6 space-y-6">
+                        <div class="relative">
+                            <span class="absolute -left-[34px] top-1 w-4 h-4 rounded-full bg-[#D6B477] border-4 border-[#FFDB9B]"></span>
+                            <h3 class="text-sm font-semibold">Step 1: Booking Request Review</h3>
+                            <p class="mt-1 text-sm leading-relaxed text-[#45474C]">Our team reviews your requested car and rental details.</p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-[34px] top-1 w-4 h-4 rounded-full bg-[#DAE3F3] border-4 border-[#EFF4FF]"></span>
+                            <h3 class="text-sm font-semibold">Step 2: Confirm Your Details</h3>
+                            <p class="mt-1 text-sm leading-relaxed text-[#45474C]">
+                                You may be contacted to verify your driver's information
+                                and schedule.
+                            </p>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-[34px] top-1 w-4 h-4 rounded-full bg-[#DAE3F3] border-4 border-[#EFF4FF]"></span>
+                            <h3 class="text-sm font-semibold">Step 3: Pickup Your Car</h3>
+                            <p class="mt-1 text-sm leading-relaxed text-[#45474C]">
+                                Once confirmed, collect the car at the agreed location and time.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+            </div>
 
-            <h3>Step 1: Booking Request Review</h3>
-            <p>Our team reviews your requested car and rental details.</p>
+            <div class="lg:col-span-2 space-y-6 min-w-0">
 
-            <h3>Step 2: Confirm Your Details</h3>
-            <p>
-                You may be contacted to verify your driver's information
-                and schedule.
-            </p>
+                <!-- Pickup and Return Details -->
+                <section class="rounded-lg border border-gray-200 bg-white p-6">
+                    <h2 class="mb-6 text-sm font-bold uppercase tracking-wider">Rental Logistics</h2>
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="key-round" class="w-9 h-9 p-2 rounded bg-[#EFF4FF] shrink-0"></i>
+                        <div>
+                            <h3 class="text-xs font-semibold uppercase tracking-wider text-[#755A26]">Car Pickup</h3>
+                            <p class="mt-2 text-sm font-medium">Date and Time: <span id="pickupDate">To Be Confirmed</span></p>
+                            <p class="mt-1 text-sm text-[#45474C]">Location: <span id="pickupLocation">To Be Confirmed</span></p>
+                        </div>
+                    </div>
+                    <div class="mt-6 flex items-start gap-3">
+                        <i data-lucide="check-circle" class="w-9 h-9 p-2 rounded bg-[#EFF4FF] shrink-0"></i>
+                        <div>
+                            <h3 class="text-xs font-semibold uppercase tracking-wider text-[#755A26]">Car Return</h3>
+                            <p class="mt-2 text-sm font-medium">Date and Time: <span id="returnDate">To Be Confirmed</span></p>
+                            <p class="mt-1 text-sm text-[#45474C]">Location: <span id="returnLocation">To Be Confirmed</span></p>
+                        </div>
+                    </div>
+                    <div class="mt-6 rounded bg-[#EFF4FF] p-4">
+                        <h3 class="text-sm font-semibold">Pickup &amp; Return Information</h3>
+                        <p id="tripNote" class="mt-2 text-xs leading-relaxed text-[#45474C]">This standalone example does not contain customer booking data.</p>
+                    </div>
+                </section>
 
-            <h3>Step 3: Pickup Your Car</h3>
-            <p>
-                Once confirmed, collect the car at the agreed location and time.
-            </p>
-        </section>
+                <!-- Rental Price -->
+                <section id="summary" class="rounded-lg border border-gray-200 bg-white p-6">
+                    <h2 class="text-sm font-bold uppercase tracking-wider">Rental Price Summary</h2>
+                    <p id="priceHeading" class="mt-2 text-xs text-[#727B89]">Example amounts for a 3-day rental</p>
 
-        <hr>
+                    <table class="mt-5 w-full text-sm">
+                        <thead class="text-xs text-[#727B89]">
+                            <tr>
+                                <th scope="col" class="text-left pb-3 font-medium">Description</th>
+                                <th scope="col" class="text-right pb-3 font-medium">Amount</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-[#45474C]">
+                            <tr>
+                                <td class="py-2 pr-2" id="rentalLabel">Car Rental (3 Days × $350)</td>
+                                <td class="py-2 text-right whitespace-nowrap text-[#101827]" id="rentalPrice">$1,050.00</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 pr-2" id="protectionName">Premium Protection (3 Days)</td>
+                                <td class="py-2 text-right whitespace-nowrap text-[#101827]" id="protectionPrice">$135.00</td>
+                            </tr>
+                            <tr id="driverRow" class="hidden">
+                                <td class="py-2 pr-2">Additional Driver</td>
+                                <td id="driverPrice" class="py-2 text-right whitespace-nowrap text-[#101827]">$0</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2 pr-2">Service Fees</td>
+                                <td class="py-2 text-right whitespace-nowrap text-[#101827]">$75.00</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr class="bg-[#EFF4FF]">
+                                <th scope="row" class="rounded-l p-3 text-left font-semibold" id="totalLabel">Example Total</th>
+                                <td class="rounded-r p-3 text-right whitespace-nowrap text-xl md:text-2xl font-bold font-[Manrope,Arial,sans-serif]"><strong id="totalPrice">$1,260.00</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
 
-        <!-- Pickup and Return Details -->
-        <section>
-            <h2>Rental Logistics</h2>
-
-            <h3>Car Pickup</h3>
-            <p>Date and Time: To Be Confirmed</p>
-            <p>Location: To Be Confirmed</p>
-
-            <h3>Car Return</h3>
-            <p>Date and Time: To Be Confirmed</p>
-            <p>Location: To Be Confirmed</p>
-
-            <h3>Pickup &amp; Return Information</h3>
-            <p>This standalone example does not contain customer booking data.</p>
-        </section>
-
-        <hr>
-
-        <!-- Rental Price -->
-        <section id="summary">
-            <h2>Rental Price Summary</h2>
-            <p>Example amounts for a 3-day rental</p>
-
-            <table>
-                <tr>
-                    <th scope="col">Description</th>
-                    <th scope="col">Amount</th>
-                </tr>
-                <tr>
-                    <td>Car Rental (3 Days × $350)</td>
-                    <td>$1,050.00</td>
-                </tr>
-                <tr>
-                    <td>Premium Protection (3 Days)</td>
-                    <td>$135.00</td>
-                </tr>
-                <tr>
-                    <td>Service Fees</td>
-                    <td>$75.00</td>
-                </tr>
-                <tr>
-                    <th scope="row">Example Total</th>
-                    <td><strong>$1,260.00</strong></td>
-                </tr>
-            </table>
-
-            <p>
-                Prices shown are examples only. The actual total depends on
-                the car, dates, selected extras, and applicable fees.
-            </p>
-            <p>Booking request status: <strong>In Review</strong></p>
-        </section>
+                    <p id="priceNote" class="mt-4 text-xs leading-relaxed text-[#727B89]">
+                        Prices shown are examples only. The actual total depends on
+                        the car, dates, selected extras, and applicable fees.
+                    </p>
+                    <p class="mt-5 rounded bg-[#DAE3F3] p-4 text-sm flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4 shrink-0 text-[#755A26]"></i> <span>Booking request status: <strong>In Review</strong></span></p>
+                </section>
+            </div>
+        </div>
     </main>
 
-    <hr>
+    <footer class="bg-[#101827] text-[#727B89] border-t border-[#202938]">
+        <div class="max-w-7xl mx-auto px-5 pt-10 pb-6">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
+                <section id="about">
+                    <a href="#home" class="flex items-center gap-3 text-white">
+                        <span class="w-10 h-10 rounded-full border border-[#D6B477] text-[#D6B477] flex items-center justify-center shrink-0"><i data-lucide="car-front" class="w-6 h-6"></i></span>
+                        <h2 class="text-2xl font-semibold font-[Manrope,Arial,sans-serif] tracking-widest">City<span class="text-[#D6B477]">Ride</span></h2>
+                    </a>
+                    <p class="mt-4 leading-relaxed">
+                        Experience premium car rentals with comfort, style,
+                        and exceptional service.
+                    </p>
+                </section>
 
-    <footer>
-        <section id="about">
-            <h2>CityRide</h2>
-            <p>
-                Experience premium car rentals with comfort, style,
-                and exceptional service.
-            </p>
-        </section>
+                <div>
+                    <h3 class="mb-4 text-xs font-semibold uppercase tracking-wider text-white">Site Sections</h3>
+                    <nav aria-label="Site Sections">
+                        <ul class="space-y-2">
+                            <li><a href="#home" class="transition-colors duration-300 hover:text-white">Home</a></li>
+                            <li><a href="#cars" class="transition-colors duration-300 hover:text-white">Our Cars</a></li>
+                            <li><a href="#about" class="transition-colors duration-300 hover:text-white">About Us</a></li>
+                            <li><a href="#contact" class="transition-colors duration-300 hover:text-white">Contact</a></li>
+                        </ul>
+                    </nav>
+                </div>
 
-        <h3>Site Sections</h3>
-        <nav aria-label="Site Sections">
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#cars">Our Cars</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+                <div>
+                    <h3 class="mb-4 text-xs font-semibold uppercase tracking-wider text-white">Fleet Categories</h3>
+                    <ul class="space-y-2">
+                        <li>Luxury &amp; Premium</li>
+                        <li>Performance</li>
+                        <li>Electric &amp; Hybrid</li>
+                        <li>Economy</li>
+                        <li>SUVs &amp; Minivans</li>
+                    </ul>
+                </div>
 
-        <h3>Fleet Categories</h3>
-        <ul>
-            <li>Luxury &amp; Premium</li>
-            <li>Performance</li>
-            <li>Electric &amp; Hybrid</li>
-            <li>Economy</li>
-            <li>SUVs &amp; Minivans</li>
-        </ul>
+                <section id="contact">
+                    <h3 class="mb-4 text-xs font-semibold uppercase tracking-wider text-white">Contact &amp; Concierge</h3>
+                    <div class="flex gap-2 mb-4">
+                        <i data-lucide="phone" class="w-4 h-4 shrink-0 text-[#D6B477]"></i>
+                        <div>
+                            <p class="text-white">Phone: +970 599 564</p>
+                            <p class="mt-1 text-xs">24/7 Customer Support</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-2 mb-4">
+                        <i data-lucide="mail" class="w-4 h-4 shrink-0 text-[#D6B477]"></i>
+                        <div>
+                            <p class="text-white">Email: <a href="mailto:info@cityride.com" class="break-all transition-colors duration-300 hover:text-[#D6B477]">info@cityride.com</a></p>
+                            <p class="mt-1 text-xs">Direct Reservation Desk</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-2">
+                        <i data-lucide="map-pin" class="w-4 h-4 shrink-0 text-[#D6B477]"></i>
+                        <div>
+                            <p class="text-white">Address: Nablus, Palestine</p>
+                            <p class="mt-1 text-xs">CityRide Main Office</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
 
-        <section id="contact">
-            <h3>Contact &amp; Concierge</h3>
-            <p>Phone: +970 599 564</p>
-            <p>24/7 Customer Support</p>
-
-            <p>Email: info@cityride.com</p>
-            <p>Direct Reservation Desk</p>
-
-            <p>Address: Nablus, Palestine</p>
-            <p>CityRide Main Office</p>
-        </section>
-
-        <hr>
-
-        <p>&copy; 2026 CityRide. All rights reserved.</p>
-
-        <nav aria-label="Legal Links">
-            <a href="#">Terms &amp; Conditions</a>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Rental Agreement</a>
-            <a href="#">Security</a>
-        </nav>
+            <div class="mt-9 border-t border-[#202938] pt-5 flex flex-wrap justify-between gap-4 text-xs">
+                <p>&copy; 2026 CityRide. All rights reserved.</p>
+                <nav aria-label="Legal Links" class="flex flex-wrap gap-4">
+                    <a href="#" class="transition-colors duration-300 hover:text-white">Terms &amp; Conditions</a>
+                    <a href="#" class="transition-colors duration-300 hover:text-white">Privacy Policy</a>
+                    <a href="#" class="transition-colors duration-300 hover:text-white">Rental Agreement</a>
+                    <a href="#" class="transition-colors duration-300 hover:text-white">Security</a>
+                </nav>
+            </div>
+        </div>
     </footer>
+
+    <script>
+
+        const bookingDetails = new URLSearchParams(window.location.search);
+
+        function showDetail(id, name) {
+            const value = bookingDetails.get(name);
+            if (value) {
+                document.getElementById(id).textContent = value;
+            }
+        }
+
+        if (bookingDetails.get("car")) {
+            showDetail("carName", "car");
+            showDetail("carModel", "model");
+            showDetail("carPower", "power");
+            showDetail("carAcceleration", "acceleration");
+            showDetail("carEngine", "engine");
+            document.getElementById("carSpecs").classList.remove("hidden");
+
+            const carImage = document.getElementById("carImage");
+            const photo = bookingDetails.get("image");
+
+            if (photo) {
+                carImage.addEventListener("load", function() {
+                    carImage.classList.remove("hidden");
+                });
+                carImage.addEventListener("error", function() {
+                    carImage.classList.add("hidden");
+                });
+                carImage.src = photo;
+                carImage.alt = bookingDetails.get("car");
+            }
+        }
+
+        showDetail("carCategory", "category");
+        showDetail("pickupDate", "pickupDate");
+        showDetail("pickupLocation", "pickup");
+        showDetail("returnDate", "returnDate");
+        showDetail("returnLocation", "returnLocation");
+
+        if (bookingDetails.get("pickupDate") && bookingDetails.get("returnDate")) {
+            document.getElementById("tripNote").textContent =
+                "Requested pickup and return details. Subject to confirmation.";
+        }
+
+        const days = Number(bookingDetails.get("days"));
+        const rate = Number(bookingDetails.get("rate"));
+        const premium = bookingDetails.get("premium") === "true";
+        const extraDriver = bookingDetails.get("extraDriver") === "true";
+
+        function money(price) {
+            return "$" + price.toLocaleString("en-US", {
+                maximumFractionDigits: 2
+            });
+        }
+
+        function calculatePrice() {
+
+            if (!Number.isInteger(days) || days <= 0 ||
+                !Number.isFinite(rate) || rate <= 0) {
+                return;
+            }
+
+            const rental = days * rate;
+            let protection = 0;
+            let driver = 0;
+            const serviceFees = 75;
+
+            if (premium) {
+                protection = days * 45;
+                document.getElementById("protectionName").textContent = "Premium Protection";
+                document.getElementById("protectionPrice").textContent = money(protection);
+            } else {
+                document.getElementById("protectionName").textContent = "Standard Coverage";
+                document.getElementById("protectionPrice").textContent = "Included";
+            }
+
+            if (extraDriver) {
+                driver = days * 25;
+                document.getElementById("driverRow").classList.remove("hidden");
+                document.getElementById("driverPrice").textContent = money(driver);
+            } else {
+                document.getElementById("driverRow").classList.add("hidden");
+            }
+
+            const total = rental + protection + driver + serviceFees;
+
+            let dayText = " Days";
+            if (days === 1) {
+                dayText = " Day";
+            }
+
+            document.getElementById("rentalLabel").textContent =
+                "Car Rental (" + days + dayText + " × " + money(rate) + ")";
+
+            document.getElementById("rentalPrice").textContent = money(rental);
+            document.getElementById("totalPrice").textContent = money(total);
+            document.getElementById("priceHeading").textContent = "Estimated rental amounts";
+            document.getElementById("totalLabel").textContent = "Estimated Total";
+
+            let rateText = "the selected car rate of " + money(rate);
+
+            if (bookingDetails.get("exampleRate") === "true") {
+                rateText = "the example rate of " + money(rate);
+            }
+
+            document.getElementById("carRate").textContent = money(rate) + " / day (estimate)";
+            document.getElementById("priceNote").textContent =
+                "Estimate based on " + rateText +
+                " per day. Meet & Greet has no price specified and is not included in this estimate.";
+        }
+
+        calculatePrice();
+
+        const legalLinks = document.querySelectorAll('footer a[href="#"]');
+        for (let i = 0; i < legalLinks.length; i++) {
+            legalLinks[i].addEventListener("click", function(event) {
+                event.preventDefault();
+            });
+        }
+    </script>
+      <script src="https://unpkg.com/lucide@latest"></script>
+
+       <script>
+    lucide.createIcons();
+</script>
+
 </body>
 </html>
