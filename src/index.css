@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #101827;
+  --color-gold: #d6b477;
+  --color-charcoal: #202938;
+  --color-slate: #727b89;
+  --color-canvas: #f8f9ff;
+
+  --font-heading: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --animate-drawer-in: drawer-in 200ms ease-out;
+
+  @keyframes drawer-in {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+  }
+  input,
+  select,
+  textarea,
+  fieldset {
+    min-width: 0;
+  }
+  :focus-visible {
+    outline: 2px solid #755a26;
+    outline-offset: 3px;
+  }
+}
+.account-layout {
+  align-items: start;
+}
+@media (min-width: 1024px) {
+  .account-layout > nav {
+    position: sticky;
+    top: 5.5rem;
+    min-height: min(38rem, 75vh);
+  }
+}
+[data-terms-hero] {
+  background: linear-gradient(115deg, #eff4ff, #f8f9ff 72%, #ffdea64d);
+}
+.account-layout article,
+.account-layout section,
+main form {
+  min-width: 0;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-canvas);
+  }
+  button,
+  summary,
+  select {
+    cursor: pointer;
+  }
+  main {
+    overflow-wrap: break-word;
+  }
+}
+@media (min-width: 1024px) {
+  .account-layout {
+    min-height: calc(100vh - 72px);
+  }
+  .account-layout > nav {
+    min-height: calc(100vh - 8rem);
+  }
+}
