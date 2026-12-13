@@ -1,25 +1,22 @@
-import FleetPhoto from "../components/FleetPhoto";
 import { Link, useNavigate, useLocation } from "react-router";
 import useDemoAccount from "../hooks/useDemoAccount";
 import { useState } from "react";
+
 export default function Login() {
   const { login } = useDemoAccount();
-  const navigate = useNavigate(),
-    location = useLocation();
+  const navigate = useNavigate();
+  const location = useLocation();
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
-  async function submit(e) {
-    e.preventDefault();
+
+  async function submit(event) {
+    event.preventDefault();
     if (busy) return;
-    const fields = e.currentTarget.elements;
+    const { em, pass, check } = event.currentTarget.elements;
     setBusy(true);
     setMessage("");
     try {
-      const ok = await login(
-        fields.email.value,
-        fields.password.value,
-        fields.check.checked,
-      );
+      const ok = await login(em.value, pass.value, check.checked);
       if (!ok) {
         setMessage("Incorrect email/password, Try again.");
         return;
@@ -47,179 +44,258 @@ export default function Login() {
       { replace: true },
     );
   }
+
+  // عشان يبين التيلوند
+
   return (
-    <>
-      <Link
-        to="/"
-        className="absolute z-30 right-3 top-2 rounded bg-primary px-3 py-2 text-xs text-canvas shadow-sm transition-colors duration-150 hover:bg-primary/90"
-      >
-        CityRide Home
-      </Link>
-      <div className="min-h-screen border-2 border-white rounded-xl overflow-hidden flex flex-col lg:flex-row">
-        <div className="w-full lg:w-5/12 bg-white p-5 sm:p-10 flex flex-col justify-between">
-          <div className="flex justify-between items-center">
-            <h1 className="text-xl font-bold text-gray-700">
-              CityRide <span className="text-yellow-800">•</span>
-            </h1>
-            <span className="bg-[#EFF4FF] text-xs p-1">CLIENT PORTAL</span>
-          </div>
-
-          <div className="w-full max-w-md mx-auto my-10">
-            <p className="text-xs text-yellow-800 mb-2">─ VERIFIED ACCESS</p>
-            <h2 className="text-3xl font-semibold mb-3">Welcome Back</h2>
-            <p className="text-sm text-gray-600 mb-5">
-              Sign in to access your bespoke fleet reservations, executive
-              agreements, and concierge services.
-            </p>
-            <form onSubmit={submit}>
-              <label htmlFor="em" className="text-xs text-gray-600">
-                Corporate or Personal Email
-              </label>
-              <div className="flex items-center border-b border-gray-200 p-3 mb-4">
-                <span className="text-gray-500">@</span>
-                <input
-                  className="min-w-0 flex-1"
-                  autoComplete="username"
-                  type="email"
-                  placeholder="name@company.com"
-                  name="email"
-                  id="em"
-                  required
-                />
-              </div>
-
-              <div className="flex justify-between">
-                <label htmlFor="pass" className="text-xs text-gray-600">
-                  Password
-                </label>
-                <span className="text-xs font-bold text-gray-600"></span>
-              </div>
-              <div className="flex items-center border-b border-gray-200 p-3 mb-4">
-                <input
-                  className="min-w-0 flex-1"
-                  autoComplete="current-password"
-                  type="password"
-                  placeholder="•••••••••••"
-                  name="password"
-                  id="pass"
-                  required
-                />
-              </div>
-
-              <div className="flex items-center justify-between mb-6">
-                <div className="flex items-center gap-2">
-                  <input type="checkbox" defaultChecked id="check" />
-                  <label htmlFor="check" className="text-xs text-gray-500">
-                    Remember this device
-                  </label>
+    <main className="mx-auto max-w-[1440px] bg-canvas p-1">
+        <div className="lg:min-h-[calc(100dvh-84px)] border-2 border-primary/10 rounded-xl overflow-hidden flex flex-col lg:flex-row">
+            {/* LEFT SECTION */}
+            <div className="w-full lg:w-5/12 bg-white p-5 sm:p-10 flex flex-col justify-between">
+                {/* Header */}
+                <div className="flex flex-wrap justify-between items-center gap-2">
+                    <span className="bg-surface text-xs  p-1">
+                         CLIENT PORTAL
+                    </span>
                 </div>
-                <button
-                  type="button"
-                  className="underline text-sm"
-                  onClick={() =>
-                    setMessage(
-                      "For the demo login, use the credentials shown below.",
-                    )
-                  }
-                >
-                  Login help
-                </button>
-              </div>
+                {/* Login Form */}
+                <div className="w-full max-w-md mx-auto my-10">
+                    <p className="text-xs text-gold-ink mb-2 ">
+                        ─ VERIFIED ACCESS
+                    </p>
+                    <h1 className="text-3xl font-bold mb-3">
+                        Welcome Back
+                    </h1>
+                    <p className="text-sm text-charcoal/80 mb-5">
+                        Sign in to access your bespoke fleet reservations,
+                        executive agreements, and concierge services.
+                    </p>
+                    <form onSubmit={submit}>
+                        {/* Email */}
+                        <label htmlFor="em" className="text-xs text-charcoal">
+                            Corporate or Personal Email
+                        </label>
+                        <div className="flex items-center border-b border-primary/10 p-3 mb-4">
+                            <span className=" text-slate">@</span>
+                            <input
+                                type="email"
+                                placeholder=" name@company.com"
+                                name="email" required autoComplete="email" className="min-w-0 flex-1"
+                                id="em" />
 
-              <button
-                type="submit"
-                disabled={busy}
-                className="w-full bg-yellow-200 p-3 rounded text-sm font-semibold"
-              >
-                {busy ? "Signing in…" : "Sign In →"}
-              </button>
+                        </div>
 
-              <p role="status" className="mt-3 text-sm font-semibold">
-                {message}
-              </p>
-            </form>
+                        {/* Password */}
+                        <div className="flex justify-between">
+                            <label htmlFor="pass" className="text-xs text-charcoal">
+                                Password
+                            </label>
 
-            <p className="text-xs text-gray-500 mt-7">
-              Don't have an account?
-              <Link
-                to="/register"
-                className="underline text-black font-semibold"
-              >
-                Create an account / Register
-              </Link>
-            </p>
-          </div>
+                            <span className="text-xs font-bold text-charcoal/80">
+                                PASSKEY READY
+                            </span>
+                        </div>
+                        <div className="flex items-center border-b border-primary/10 p-3 mb-4">
+                            <input
+                                type="password"
+                                placeholder="•••••••••••"
+                                name="password" required autoComplete="current-password" className="min-w-0 flex-1"
+                                id="pass"
+                             />
+                        </div>
 
-          <div>
-            <div className="flex justify-between text-xs font-semibold text-gray-500">
-              <span>CITYRIDE FLEET SYSTEMS</span>
-              <span>PROTOCOL V4.19</span>
-            </div>
-          </div>
+                        {/* Remember Me */}
+             <div className="flex items-center justify-between mb-6">
+
+        <div className="flex items-center gap-2">
+            <input type="checkbox" defaultChecked id="check" />
+
+            <label htmlFor="check" className="text-xs text-slate">
+                Remember this device
+            </label>
         </div>
 
-        <div className="w-full lg:w-7/12 relative min-h-[26rem] lg:min-h-screen text-white">
-          <FleetPhoto
-            slug="bmw-7-series"
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-t from-primary via-primary/50 to-primary/20"
-          />
-          <div className="relative z-10 p-8 h-full flex flex-col justify-between">
-            <div>
-              <div className="flex justify-between items-center mb-6">
-                <span className="bg-gray-900 p-2 rounded-full text-xs">
-                  ● EXECUTIVE FLAGSHIP SERVICE
-                </span>
-                <span className="text-xs">CITYRIDE CONCIERGE</span>
-              </div>
+        <Link to="/contact"
+           className="text-xs text-gold-ink">
+            Forgot password?
+        </Link>
 
-              <div className="rounded bg-primary/80 p-3 flex justify-between">
-                <div>
-                  <p className="text-gold text-xs mb-2">FLEET POWER</p>
-                  <h3 className="font-bold">CityRide</h3>
-                  <p className="text-gray-400 text-xs">Fleet selection</p>
+    </div>
+                        {/* Sign In */}
+                        <button
+                            type="submit" disabled={busy}
+                            className="w-full bg-gold p-3 rounded text-sm font-semibold">
+                            {busy ? "Signing in…" : "Sign In →"}
+                        </button>
+
+                        <p role="status" className="mt-3 text-sm font-semibold">{message}</p>
+                    </form>
+                    {/* Register */}
+                    <p className="text-xs text-slate mt-7">
+                        Don't have an account?
+
+                        <Link to="/register" className=" underline text-primary font-semibold">
+                            Create an account / Register
+                        </Link>
+                    </p>
                 </div>
+                {/* Footer */}
                 <div>
-                  <p className="text-gold text-xs mb-2">CONCIERGE</p>
-                  <h3 className="font-bold">24/7</h3>
-                  <p className="text-gray-400 text-xs">Client support</p>
+
+                    <div className="bg-surface p-4 text-xs text-charcoal/80 mb-4">
+
+                        Use the shared CityRide demo account to sign in.
+
+                    </div>
+                    <div className="flex justify-between text-xs font-semibold text-slate">
+                        <span>CITYRIDE FLEET SYSTEMS</span>
+                        <span>PROTOCOL V4.19</span>
+                    </div>
                 </div>
-                <div>
-                  <p className="text-gold text-xs mb-2">RESERVATIONS</p>
-                  <h3 className="font-bold">Online</h3>
-                  <p className="text-gray-400 text-xs">Trip planning</p>
-                </div>
-              </div>
             </div>
 
-            <div className="max-w-xl mt-20">
-              <p className="text-gold text-xl mb-2">★★★★★</p>
-              <h2 className="text-xl font-bold mb-3">
-                “The benchmark for high-touch luxury travel.”
-              </h2>
-              <p className="text-sm mb-6">
-                CityRide Executive Club — Priority airport delivery and
-                concierge support.
-              </p>
+            {/* RIGHT SECTION */}
+            <div className="w-full lg:w-7/12 relative text-white">
 
-              <div className="flex items-center">
-                <div className="bg-indigo-100 text-black p-3 rounded mr-3">
-                  LH
+                {/* Car Image */}
+                <img
+                    src="/loginimg.jpg"
+                    className="absolute w-full h-full object-cover"
+                    alt="Luxury Car"
+                 />
+
+
+                {/* Right Content */}
+                <div className="relative z-10 p-5 sm:p-8 h-full flex flex-col justify-between">
+
+
+                    {/* Top Section */}
+                    <div>
+
+                        <div className="flex flex-wrap justify-between items-center gap-2 mb-6">
+
+                            <span className="bg-primary p-2 rounded-full text-xs">
+                                ● EXECUTIVE FLAGSHIP SERVICE
+                            </span>
+
+                            <span className="text-xs">
+                                GLOBAL CONCOURSE 2025
+                            </span>
+
+                        </div>
+
+
+                        {/* Car Information */}
+                        <div className="bg-primary/80 p-2 flex justify-between gap-2">
+
+                            <div>
+
+                                <p className="text-gold text-xs mb-2">
+                                    FLEET POWER
+                                </p>
+
+                                <h3 className="font-bold">
+                                    621 HP
+                                </h3>
+
+                                <p className="text-canvas/75 text-xs">
+                                    Biturbo V12
+                                </p>
+
+                            </div>
+
+
+                            <div>
+
+                                <p className="text-gold text-xs mb-2">
+                                    ACOUSTIC SHIELD
+                                </p>
+
+                                <h3 className="font-bold">
+                                    Active NVH
+                                </h3>
+
+                                <p className="text-canvas/75 text-xs">
+                                    30-Speaker 4D
+                                </p>
+
+                            </div>
+
+
+                            <div>
+
+                                <p className="text-gold text-xs mb-2">
+                                    CABIN CLASS
+                                </p>
+
+                                <h3 className="font-bold">
+                                    First Tier
+                                </h3>
+
+                                <p className="text-canvas/75 text-xs">
+                                    Calfskin Suite
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    {/* Bottom Section */}
+                    <div className="max-w-xl mt-20">
+
+                        <p className="text-gold text-xl mb-2">
+                            ★★★★★
+                        </p>
+
+
+                        <h2 className="text-xl font-bold mb-3">
+
+                            “The benchmark for high-touch luxury travel.”
+
+                        </h2>
+
+
+                        <p className="text-sm  mb-6">
+
+                            CityRide Executive Club — Priority airport
+                            delivery and zero security deposits across
+                            14 international metropolises.
+
+                        </p>
+
+
+                        {/* Client Information */}
+                        <div className="flex items-center">
+
+                            <div className="bg-surface-strong text-primary p-3 rounded mr-3">
+                                LH
+                            </div>
+
+                            <div>
+
+                                <h4 className="text-sm font-bold">
+                                    Lord Harrison Vance
+                                </h4>
+
+                                <p className="text-xs text-canvas/75">
+                                    Private Family Office & Diplomatic
+                                    Chauffeur Services
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
                 </div>
-                <div>
-                  <h4 className="text-sm font-bold">Lord Harrison Vance</h4>
-                  <p className="text-xs text-gray-300">
-                    Private Family Office &amp; Diplomatic Chauffeur Services
-                  </p>
-                </div>
-              </div>
+
             </div>
-          </div>
+
         </div>
-      </div>
-    </>
+    </main>
   );
 }

@@ -21,7 +21,8 @@ import Contact from "./pages/Contact";
 import Reviews from "./pages/Reviews";
 export default function App() {
   const { pathname, hash } = useLocation();
-  const standalone = pathname === "/login" || pathname === "/register";
+  const hideFooter = ["/login", "/register", "/favorites", "/my-bookings", "/change-password"]
+    .includes(pathname.toLowerCase().replace(/\/+$/, ""));
   useEffect(() => {
     if (hash)
       document
@@ -31,7 +32,8 @@ export default function App() {
   }, [pathname, hash]);
   return (
     <DemoAccountProvider>
-      {!standalone && <Header />}
+      {/* Header */}
+      <Header />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -84,6 +86,7 @@ export default function App() {
         />
         <Route path="/contact" element={<Contact />} />
         <Route path="/reviews" element={<Reviews />} />
+        {/* Unavailable pages */}
         <Route
           path="*"
           element={
@@ -94,7 +97,8 @@ export default function App() {
           }
         />
       </Routes>
-      {!standalone && <Footer />}
+      {/* Footer */}
+      {!hideFooter && <Footer />}
     </DemoAccountProvider>
   );
 }

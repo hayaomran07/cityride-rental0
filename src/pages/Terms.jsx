@@ -34,9 +34,9 @@ function Terms() {
       <section
         data-terms-hero
         aria-labelledby="hero-title"
-        className="pt-10 p-4"
+        className="pt-8 sm:pt-10 pb-4"
       >
-        <div className="mb-8 px-5 md:px-6 lg:px-8 text-sm">
+        <div className="mx-auto max-w-[1440px] mb-8 px-4 sm:px-6 lg:px-12 text-sm">
           <nav aria-label="Breadcrumb" className="flex items-center gap-1">
             <Link
               to="/"
@@ -48,23 +48,23 @@ function Terms() {
             <span aria-hidden="true" className="text-slate">
               &gt;
             </span>
-            <b className="text-[#755A26]/80" aria-current="page">
+            <b className="text-gold-ink" aria-current="page">
               {" "}
               Terms &amp; Conditions
             </b>
           </nav>
         </div>
-        <div className="mx-auto px-5 md:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-12">
           <div className="flex flex-wrap items-center justify-between">
-            <p className="inline-flex items-center gap-2 rounded-full bg-[#FFDB9B]/40 px-2 py-1 text-[11px] font-bold uppercase tracking-wider">
+            <p className="inline-flex items-center gap-2 rounded-full bg-gold/20 px-2 py-1 text-[11px] font-bold uppercase tracking-wider">
               <span
                 aria-hidden="true"
-                className="h-1.5 w-1.5 rounded-full bg-[#755A26]"
+                className="h-1.5 w-1.5 rounded-full bg-gold-ink"
               ></span>
               Legal Repository // Protocol 2026
             </p>
             <p className="flex items-center gap-1 text-sm">
-              <RotateCwClock className="w-4 h-4 shrink-0 text-[#755A26]" />
+              <RotateCwClock className="w-4 h-4 shrink-0 text-gold-ink" />
               LAST UPDATED: NOVEMBER 26, 2026
             </p>
           </div>
@@ -85,61 +85,61 @@ function Terms() {
             </div>
           </div>
         </div>
-        <div className="mx-auto px-5 md:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-12">
           <ol
             role="list"
             className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
           >
-            <li className="rounded-lg border border-gray-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
-              <p className="mt-3 font-heading font-bold text-sm text-[#755A26]">
+            <li className="rounded-lg border border-primary/10 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
+              <p className="mt-3 font-heading font-bold text-sm text-gold-ink">
                 Chassis Match Guarantee
               </p>
-              <h3 className="mt-auto text-2xl text-black">100% Exact VIN</h3>
+              <h3 className="mt-auto text-2xl text-primary">100% Exact VIN</h3>
               <p className="mt-2 text-sm text-slate">
                 No surrogate substitutions
               </p>
             </li>
-            <li className="rounded-lg border border-gray-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
-              <p className="mt-3 font-heading font-bold text-sm text-[#755A26]">
+            <li className="rounded-lg border border-primary/10 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
+              <p className="mt-3 font-heading font-bold text-sm text-gold-ink">
                 Cancellation Window
               </p>
-              <h3 className="mt-auto text-2xl text-black">48 Hours</h3>
+              <h3 className="mt-auto text-2xl text-primary">48 Hours</h3>
               <p className="mt-2 text-sm text-slate">
                 Full zero-penalty refund
               </p>
             </li>
-            <li className="rounded-lg border border-gray-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
-              <p className="mt-3 font-heading font-bold text-sm text-[#755A26]">
+            <li className="rounded-lg border border-primary/10 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
+              <p className="mt-3 font-heading font-bold text-sm text-gold-ink">
                 Daily Allowance
               </p>
-              <h3 className="mt-auto text-2xl text-black">200–250 Mi</h3>
+              <h3 className="mt-auto text-2xl text-primary">200–250 Mi</h3>
               <p className="mt-2 text-sm text-slate">
                 Complimentary tier range
               </p>
             </li>
-            <li className="rounded-lg border border-gray-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
-              <p className="mt-3 font-heading font-bold text-sm text-[#755A26]">
+            <li className="rounded-lg border border-primary/10 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
+              <p className="mt-3 font-heading font-bold text-sm text-gold-ink">
                 Pre-Auth Security
               </p>
-              <h3 className="mt-auto text-2xl text-black">$2.5k – $3.5k</h3>
+              <h3 className="mt-auto text-2xl text-primary">$2.5k – $3.5k</h3>
               <p className="mt-2 text-sm text-slate">Auto-released 48-72h</p>
             </li>
           </ol>
         </div>
       </section>
-      <section aria-labelledby="policy-title" className="pt-10 p-4">
-        <div className="grid gap-6 px-5 pb-12 md:px-6 lg:grid-cols-12 lg:px-8">
+      <section aria-labelledby="policy-title" className="pt-8 sm:pt-10 pb-4">
+        <div className="mx-auto max-w-[1440px] grid gap-6 px-4 pb-12 sm:px-6 lg:grid-cols-12 lg:px-12">
           <aside className="space-y-4 lg:sticky lg:top-24 lg:col-span-3 lg:self-start">
             <nav
               aria-labelledby="policy-title"
-              className="rounded-lg border border-gray-200 bg-white p-5"
+              className="rounded-lg border border-primary/10 bg-white p-5"
             >
               <h2
                 id="policy-title"
                 className="flex items-center gap-2 font-heading font-bold"
               >
                 <BookOpenText
-                  className="h-4 w-4 shrink-0 text-[#755A26]"
+                  className="h-4 w-4 shrink-0 text-gold-ink"
                   aria-hidden="true"
                 />
                 Document Directory
@@ -154,11 +154,11 @@ function Terms() {
                         ? "location"
                         : undefined
                     }
-                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-[#E5EEFE] aria-[current=location]:bg-[#E5EEFE] gap-2"
+                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-surface-strong aria-[current=location]:bg-surface-strong gap-2"
                   >
-                    <span className="text-[#755A26]">01.</span>
+                    <span className="text-gold-ink">01.</span>
                     Acceptance of Terms
-                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-[#755A26]">
+                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-gold-ink">
                       &gt;
                     </span>
                   </a>
@@ -171,11 +171,11 @@ function Terms() {
                         ? "location"
                         : undefined
                     }
-                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-[#E5EEFE] aria-[current=location]:bg-[#E5EEFE] gap-2"
+                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-surface-strong aria-[current=location]:bg-surface-strong gap-2"
                   >
-                    <span className="text-[#755A26]">02.</span>
+                    <span className="text-gold-ink">02.</span>
                     Driver Eligibility &amp; Verification
-                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-[#755A26]">
+                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-gold-ink">
                       &gt;
                     </span>
                   </a>
@@ -189,11 +189,11 @@ function Terms() {
                         ? "location"
                         : undefined
                     }
-                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-[#E5EEFE] aria-[current=location]:bg-[#E5EEFE] gap-2"
+                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-surface-strong aria-[current=location]:bg-surface-strong gap-2"
                   >
-                    <span className="text-[#755A26]">03. </span> Reservations
+                    <span className="text-gold-ink">03. </span> Reservations
                     &amp; Confirmation
-                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-[#755A26]">
+                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-gold-ink">
                       &gt;
                     </span>
                   </a>
@@ -206,11 +206,11 @@ function Terms() {
                         ? "location"
                         : undefined
                     }
-                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-[#E5EEFE] aria-[current=location]:bg-[#E5EEFE] gap-2"
+                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-surface-strong aria-[current=location]:bg-surface-strong gap-2"
                   >
-                    <span className="text-[#755A26]">04. </span> Rental Fees
+                    <span className="text-gold-ink">04. </span> Rental Fees
                     &amp; Payment Protocols
-                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-[#755A26]">
+                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-gold-ink">
                       &gt;
                     </span>
                   </a>
@@ -223,11 +223,11 @@ function Terms() {
                         ? "location"
                         : undefined
                     }
-                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-[#E5EEFE] aria-[current=location]:bg-[#E5EEFE] gap-2"
+                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-surface-strong aria-[current=location]:bg-surface-strong gap-2"
                   >
-                    <span className="text-[#755A26]">05. </span> Security
+                    <span className="text-gold-ink">05. </span> Security
                     Deposit &amp; Authorizations
-                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-[#755A26]">
+                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-gold-ink">
                       &gt;
                     </span>
                   </a>
@@ -240,11 +240,11 @@ function Terms() {
                         ? "location"
                         : undefined
                     }
-                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-[#E5EEFE] aria-[current=location]:bg-[#E5EEFE] gap-2"
+                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-surface-strong aria-[current=location]:bg-surface-strong gap-2"
                   >
-                    <span className="text-[#755A26]">06. </span> Cancellations
+                    <span className="text-gold-ink">06. </span> Cancellations
                     &amp; Itinerary Changes
-                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-[#755A26]">
+                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-gold-ink">
                       &gt;
                     </span>
                   </a>
@@ -257,11 +257,11 @@ function Terms() {
                         ? "location"
                         : undefined
                     }
-                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-[#E5EEFE] aria-[current=location]:bg-[#E5EEFE] gap-2"
+                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-surface-strong aria-[current=location]:bg-surface-strong gap-2"
                   >
-                    <span className="text-[#755A26]">07. </span> Handover &amp;
+                    <span className="text-gold-ink">07. </span> Handover &amp;
                     Return Protocol
-                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-[#755A26]">
+                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-gold-ink">
                       &gt;
                     </span>
                   </a>
@@ -274,11 +274,11 @@ function Terms() {
                         ? "location"
                         : undefined
                     }
-                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-[#E5EEFE] aria-[current=location]:bg-[#E5EEFE] gap-2"
+                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-surface-strong aria-[current=location]:bg-surface-strong gap-2"
                   >
-                    <span className="text-[#755A26]">08. </span> Insurance &amp;
+                    <span className="text-gold-ink">08. </span> Insurance &amp;
                     Liability Architecture
-                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-[#755A26]">
+                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-gold-ink">
                       &gt;
                     </span>
                   </a>
@@ -291,11 +291,11 @@ function Terms() {
                         ? "location"
                         : undefined
                     }
-                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-[#E5EEFE] aria-[current=location]:bg-[#E5EEFE] gap-2"
+                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-surface-strong aria-[current=location]:bg-surface-strong gap-2"
                   >
-                    <span className="text-[#755A26]">09. </span> Vehicle
+                    <span className="text-gold-ink">09. </span> Vehicle
                     Operation Restrictions
-                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-[#755A26]">
+                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-gold-ink">
                       &gt;
                     </span>
                   </a>
@@ -308,11 +308,11 @@ function Terms() {
                         ? "location"
                         : undefined
                     }
-                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-[#E5EEFE] aria-[current=location]:bg-[#E5EEFE] gap-2"
+                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-surface-strong aria-[current=location]:bg-surface-strong gap-2"
                   >
-                    <span className="text-[#755A26]">10. </span> Data Protection
+                    <span className="text-gold-ink">10. </span> Data Protection
                     &amp; Privacy
-                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-[#755A26]">
+                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-gold-ink">
                       &gt;
                     </span>
                   </a>
@@ -325,11 +325,11 @@ function Terms() {
                         ? "location"
                         : undefined
                     }
-                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-[#E5EEFE] aria-[current=location]:bg-[#E5EEFE] gap-2"
+                    className="group flex rounded px-3 py-2 text-sm transition-colors duration-150 hover:bg-surface-strong aria-[current=location]:bg-surface-strong gap-2"
                   >
-                    <span className="text-[#755A26]">11. </span> Concierge &amp;
+                    <span className="text-gold-ink">11. </span> Concierge &amp;
                     Legal Contact
-                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-[#755A26]">
+                    <span className="ml-auto text-canvas transition-colors duration-150 group-hover:text-slate group-aria-[current=location]:text-gold-ink">
                       &gt;
                     </span>
                   </a>
@@ -337,38 +337,38 @@ function Terms() {
               </ol>
             </nav>
 
-            <div className="rounded-lg bg-gradient-to-br from-black via-black to-[#211907] p-6 text-white shadow-md">
-              <p className="flex gap-1 text-[#FFDEA6]">
-                <CircleHelp className="w-6 h-6 shrink-0 text-[#FFDEA6]" />
+            <div className="rounded-lg bg-gradient-to-br from-primary via-primary to-charcoal p-6 text-white shadow-md">
+              <p className="flex gap-1 text-gold">
+                <CircleHelp className="w-6 h-6 shrink-0 text-gold" />
                 Client Concierge
               </p>
               <h3 className="text-2xl">Questions on Terms?</h3>
-              <p className="text-[#BEC7DA] text-sm">
+              <p className="text-canvas/75 text-sm">
                 Our private client desk is available 24/7 to clarify bespoke
                 rental riders, corporate leasing, or cross-border protocols.
               </p>
               <div className="mt-4 grid gap-2">
                 <Link
                   to="/popular-questions"
-                  className="flex items-center justify-center gap-2 px-4 py-2 bg-[#FFDEA6] text-[#271900] hover:bg-[#E5C283]"
+                  className="flex items-center justify-center gap-2 px-4 py-2 bg-gold text-primary hover:bg-gold-hover"
                 >
-                  <Headset className="w-6 h-6 shrink-0 text-[#271900]" />
+                  <Headset className="w-6 h-6 shrink-0 text-primary" />
                   Browse Popular Questions
                 </Link>
                 <a
                   href="#Concierge-&-Legal-Contact"
-                  className="mt-1 flex items-center justify-center gap-2 px-4 py-2 bg-[#131C2A] text-white hover:bg-[#DAE3F3]/20"
+                  className="mt-1 flex items-center justify-center gap-2 px-4 py-2 bg-primary text-white hover:bg-white/20"
                 >
                   <Mail className="w-6 h-6 shrink-0 text-gold" />
                   Direct Legal Desk
                 </a>
               </div>
             </div>
-            <div className="flex items-center gap-3 rounded-lg bg-[#E0E9F9]/60 p-4">
-              <ShieldCheck className="w-6 h-6 shrink-0 text-[#755A26]" />
+            <div className="flex items-center gap-3 rounded-lg bg-surface-strong/60 p-4">
+              <ShieldCheck className="w-6 h-6 shrink-0 text-gold-ink" />
               <div>
-                <p className="font-bold text-[#131C27]">Enforceable Protocol</p>
-                <p className="text-sm text-[#7B8496]">
+                <p className="font-bold text-primary">Enforceable Protocol</p>
+                <p className="text-sm text-slate">
                   Governed by Nablus's Civil Code
                 </p>
               </div>
@@ -381,19 +381,19 @@ function Terms() {
               number="01"
               title="Acceptance of Terms"
               label={
-                <span className="ml-auto rounded px-2 py-1 text-sm font-bold uppercase text-[#755A26]">
+                <span className="ml-auto rounded px-2 py-1 text-sm font-bold uppercase text-gold-ink">
                   Binding Covenant
                 </span>
               }
             >
-              <p className="mt-2 mx-4 text-md leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-md leading-6 text-charcoal">
                 By accessing, browsing, submitting reservation requisitions, or
                 accepting physical possession of any vehicle within the CityRide
                 fleet portfolio, you (“The Renter” or “Authorized Principal”)
                 agree unconditionally to be bound by this Master Vehicle Lease
                 Agreement and all associated annexes.
               </p>
-              <p className="mt-2 mx-4 text-md leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-md leading-6 text-charcoal">
                 These Terms constitute a legally enforceable commercial contract
                 between you and CityRide Bespoke Automotives LLC. If you do not
                 consent to every covenant contained herein, you must immediately
@@ -404,7 +404,7 @@ function Terms() {
               </p>
 
               <p className="mt-2 mx-4 flex gap-2">
-                <Gavel className="w-6 h-6 shrink-0 text-[#755A26]"></Gavel>
+                <Gavel className="w-6 h-6 shrink-0 text-gold-ink"></Gavel>
                 CityRide reserves the right to modify operating protocols at its
                 sole discretion. Revisions become effective instantaneously upon
                 publication to the CityRide legal repository with verified
@@ -416,21 +416,21 @@ function Terms() {
               number="02"
               title="Driver Eligibility & Verification"
               label={
-                <span className="ml-auto rounded px-2 py-1 text-sm text-[#755A26] font-bold uppercase">
+                <span className="ml-auto rounded px-2 py-1 text-sm text-gold-ink font-bold uppercase">
                   CREDENTIAL CRITERIA
                 </span>
               }
             >
-              <p className="mt-2 mx-4 text-xl leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-xl leading-6 text-charcoal">
                 Owing to the extreme performance envelopes and mechanical
                 exclusivity of CityRide vehicles, all primary drivers and
                 secondary designated drivers must fulfill stringent verification
                 protocols prior to ignition clearance:
               </p>
               <div className="mt-6 grid gap-12 md:grid-cols-2">
-                <div className="rounded-lg bg-[#EFF4FF] p-4">
+                <div className="rounded-lg bg-surface p-4">
                   <h4 className="flex items-center gap-2 font-bold text-2xl">
-                    <CalendarDays className="w-6 h-6 mt-1 shrink-0 text-[#755A26]" />
+                    <CalendarDays className="w-6 h-6 mt-1 shrink-0 text-gold-ink" />
                     Minimum Age Threshold
                   </h4>
                   <p>
@@ -440,9 +440,9 @@ function Terms() {
                     minimum operator age of 28 years.
                   </p>
                 </div>
-                <div className="rounded-lg bg-[#EFF4FF] p-4">
+                <div className="rounded-lg bg-surface p-4">
                   <h4 className="flex items-center gap-2 font-bold text-2xl">
-                    <IdCard className="w-6 h-6 mt-1 shrink-0 text-[#755A26]" />
+                    <IdCard className="w-6 h-6 mt-1 shrink-0 text-gold-ink" />
                     License Validation
                   </h4>
                   <p>
@@ -452,9 +452,9 @@ function Terms() {
                     photocopies are rigorously declined.
                   </p>
                 </div>
-                <div className="rounded-lg bg-[#EFF4FF] p-4">
+                <div className="rounded-lg bg-surface p-4">
                   <h4 className="flex items-center gap-2 font-bold text-2xl">
-                    <ClipboardCheck className="w-6 h-6 mt-1 shrink-0 text-[#755A26]" />
+                    <ClipboardCheck className="w-6 h-6 mt-1 shrink-0 text-gold-ink" />
                     Three-Year Clean History
                   </h4>
                   <p>
@@ -464,9 +464,9 @@ function Terms() {
                     driving convictions within the trailing 5-year bracket.
                   </p>
                 </div>
-                <div className="rounded-lg bg-[#EFF4FF] p-4">
+                <div className="rounded-lg bg-surface p-4">
                   <h4 className="flex items-center gap-2 font-bold text-2xl">
-                    <Fingerprint className="w-6 h-6 mt-1 shrink-0 text-[#755A26]" />
+                    <Fingerprint className="w-6 h-6 mt-1 shrink-0 text-gold-ink" />
                     Real-time Biometric KYC
                   </h4>
                   <p>
@@ -480,7 +480,7 @@ function Terms() {
               <p className="mx-6 mt-4">
                 <span className="font-bold text-charcoal">
                   Sole Driver Principle:
-                </span>
+                </span>{" "}
                 No unauthorized individual may operate the vehicle under any
                 circumstances. Allowing an unauthorized person behind the
                 steering wheel constitutes an immediate breach, instantly
@@ -493,38 +493,38 @@ function Terms() {
               number="03"
               title="Reservations & Confirmation"
               label={
-                <span className="ml-auto rounded px-2 py-1 text-sm text-[#755A26] font-bold uppercase">
+                <span className="ml-auto rounded px-2 py-1 text-sm text-gold-ink font-bold uppercase">
                   VIN ALLOCATION
                 </span>
               }
             >
-              <p className="mt-2 mx-4 text-md leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-md leading-6 text-charcoal">
                 Unlike conventional mass-market rental providers, CityRide
-                operates on an
+                operates on an{" "}
                 <span className="font-bold">
                   Exact Chassis &amp; VIN Guarantee
-                </span>
+                </span>{" "}
                 model. When your booking receives formal confirmation, the exact
                 chassis number, exterior coachwork finish, and bespoke interior
                 specification shown during checkout are locked specifically to
                 your itinerary.
               </p>
-              <p className="mt-2 mx-4 text-md leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-md leading-6 text-charcoal">
                 A reservation request is deemed legally confirmed only after:
               </p>
               <ul className="mt-3 space-y-2 pl-2">
                 <li className="flex items-start gap-2 text-sm">
-                  <CircleCheck className="h-4 w-4 shrink-0 text-[#755A26]" />
+                  <CircleCheck className="h-4 w-4 shrink-0 text-gold-ink" />
                   Full settlement of the upfront rental tariff or specified
                   deposit via an approved primary payment method.
                 </li>
                 <li className="flex items-start gap-2 text-sm">
-                  <CircleCheck className="h-4 w-4 shrink-0 text-[#755A26]" />
+                  <CircleCheck className="h-4 w-4 shrink-0 text-gold-ink" />
                   Satisfactory underwriting clearance of the driver's MVR and
                   identity verification dossiers.
                 </li>
                 <li className="flex items-start gap-2 text-sm">
-                  <CircleCheck className="h-4 w-4 shrink-0 text-[#755A26]" />
+                  <CircleCheck className="h-4 w-4 shrink-0 text-gold-ink" />
                   Receipt of confirmed dispatch instructions including verified
                   FBO hangar, heliport, or luxury residence drop-off
                   coordinates.
@@ -536,23 +536,23 @@ function Terms() {
               number="04"
               title="Rental Fees & Payment Protocols"
               label={
-                <span className="ml-auto rounded px-2 py-1 text-sm text-[#755A26] font-bold uppercase">
+                <span className="ml-auto rounded px-2 py-1 text-sm text-gold-ink font-bold uppercase">
                   FISCAL ARCHITECTURE
                 </span>
               }
             >
-              <p className="mt-2 mx-4 text-base leading-7 text-[#45474C]">
+              <p className="mt-2 mx-4 text-base leading-7 text-charcoal">
                 All published rates reflect 24-hour cycle tranches. Quotations
                 are structured with absolute transparency and encompass
                 statutory municipal rental surcharges and standard fleet
                 preparation.
               </p>
-              <div className="mx-4 mt-4 divide-y divide-gray-200 rounded-lg bg-[#EFF4FF] p-4">
+              <div className="mx-4 mt-4 divide-y divide-primary/10 rounded-lg bg-surface p-4">
                 <p className="flex flex-col gap-2 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
                   <span className="rounded px-2 py-1 text-sm text-charcoal font-bold">
                     Daily Mileage Inclusion
                   </span>
-                  <span className="rounded px-2 py-1 text-sm text-[#755A26] font-bold">
+                  <span className="rounded px-2 py-1 text-sm text-gold-ink font-bold">
                     200 Miles (Exotic) / 250 Miles (Grand Tourer)
                   </span>
                 </p>
@@ -595,19 +595,19 @@ function Terms() {
               number="05"
               title="Security Deposit & Authorizations"
               label={
-                <span className="ml-auto rounded px-2 py-1 text-sm text-[#755A26] font-bold uppercase">
+                <span className="ml-auto rounded px-2 py-1 text-sm text-gold-ink font-bold uppercase">
                   ESCROW HOLD
                 </span>
               }
             >
-              <p className="mt-2 mx-4 text-md leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-md leading-6 text-charcoal">
                 A mandatory incidental pre-authorization hold is placed on the
                 Renter’s verified credit instrument twenty-four (24) hours
                 preceding physical ignition release:
               </p>
               <div className="my-2 grid gap-4 sm:grid-cols-2">
-                <div className="rounded-lg bg-[#E5EEFE] p-4">
-                  <p className="text-xs font-bold uppercase text-[#755A26]">
+                <div className="rounded-lg bg-surface-strong p-4">
+                  <p className="text-xs font-bold uppercase text-gold-ink">
                     TIER I / EXECUTIVE & GT
                   </p>
                   <p className="mt-1 text-xl font-bold">$2,500 Hold</p>
@@ -616,8 +616,8 @@ function Terms() {
                     basic detailing needs.
                   </p>
                 </div>
-                <div className="rounded-lg bg-[#E5EEFE] p-4">
-                  <p className="text-xs font-bold uppercase text-[#755A26]">
+                <div className="rounded-lg bg-surface-strong p-4">
+                  <p className="text-xs font-bold uppercase text-gold-ink">
                     TIER II / SUPERCAR & BESPOKE
                   </p>
                   <p className="mt-1 text-xl font-bold">$3,500 – $5,000 Hold</p>
@@ -648,29 +648,29 @@ function Terms() {
               number="06"
               title="Cancellations & Itinerary Changes"
               label={
-                <span className="ml-auto rounded px-2 py-1 text-sm text-[#755A26] font-bold uppercase">
+                <span className="ml-auto rounded px-2 py-1 text-sm text-gold-ink font-bold uppercase">
                   FLEXIBILITY TIMELINE
                 </span>
               }
             >
-              <ol className="mt-4 mx-6 space-y-6 border-l-2 border-[#DAE3F3] pl-5">
+              <ol className="mt-4 mx-6 space-y-6 border-l-2 border-primary/10 pl-5">
                 <li className="relative">
-                  <span className="absolute -left-[26px] top-3 -translate-y-1/2 h-2.5 w-2.5 rounded-full bg-[#755A26] ring-4 ring-white" />
+                  <span className="absolute -left-[26px] top-3 -translate-y-1/2 h-2.5 w-2.5 rounded-full bg-gold-ink ring-4 ring-white" />
                   <h4 className="leading-6 font-heading font-bold">
                     &gt; More than 48 hours before delivery
                   </h4>
-                  <p className="mt-1 text-[13px] leading-5 tracking-[0.01em] text-[#45474C]">
+                  <p className="mt-1 text-[13px] leading-5 tracking-[0.01em] text-charcoal">
                     Full 100% refund returned to the original card, or 110%
                     allocation as lifetime CityRide Fleet Credits without
                     blackout dates.
                   </p>
                 </li>
                 <li className="relative">
-                  <span className="absolute -left-[26px] top-3 -translate-y-1/2 h-2.5 w-2.5 rounded-full bg-[#FFDEA6] ring-4 ring-white" />
+                  <span className="absolute -left-[26px] top-3 -translate-y-1/2 h-2.5 w-2.5 rounded-full bg-gold ring-4 ring-white" />
                   <h4 className="leading-6 font-heading font-bold">
                     24 to 48 Hours Prior to Delivery
                   </h4>
-                  <p className="mt-1 text-[13px] leading-5 tracking-[0.01em] text-[#45474C]">
+                  <p className="mt-1 text-[13px] leading-5 tracking-[0.01em] text-charcoal">
                     50% rental fare reimbursement or one-time complimentary
                     calendar rescheduling within 90 days.
                   </p>
@@ -680,7 +680,7 @@ function Terms() {
                   <h4 className="leading-6 font-heading font-bold">
                     &lt; 24 Hours or Delivery No-Show
                   </h4>
-                  <p className="mt-1 text-[13px] leading-5 tracking-[0.01em] text-[#45474C]">
+                  <p className="mt-1 text-[13px] leading-5 tracking-[0.01em] text-charcoal">
                     Full 24-hour daily rate retained to indemnify vehicle
                     holding costs and private staging logistics. Security
                     deposit holds are voided immediately.
@@ -693,48 +693,48 @@ function Terms() {
               number="07"
               title="Handover & Return Protocol"
               label={
-                <span className="ml-auto rounded px-2 py-1 text-sm text-[#755A26] font-bold uppercase">
+                <span className="ml-auto rounded px-2 py-1 text-sm text-gold-ink font-bold uppercase">
                   80-POINT PROTOCOL
                 </span>
               }
             >
-              <p className="mt-2 mx-4 text-md leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-md leading-6 text-charcoal">
                 CityRide executes an industry-benchmark white-glove delivery
                 procedure. Whether requested at an executive airport FBO,
                 private yacht slip, or residential estate, each handover follows
                 a structured ritual:
               </p>
               <div className="my-4 grid gap-2 md:grid-cols-3">
-                <div className="rounded-lg bg-[#E5EEFE] p-4 text-center">
-                  <Camera className="mx-auto mb-1 h-6 w-6 text-[#755A26]" />
+                <div className="rounded-lg bg-surface-strong p-4 text-center">
+                  <Camera className="mx-auto mb-1 h-6 w-6 text-gold-ink" />
                   <h4 className="font-heading font-bold">360° LiDAR Scan</h4>
-                  <p className="mt-1 text-[16px] leading-5 text-[#7B8496]">
+                  <p className="mt-1 text-[16px] leading-5 text-slate">
                     Sub-millimeter baseline cosmetic mapping of wheels, carbon
                     lips, and panels.
                   </p>
                 </div>
-                <div className="rounded-lg bg-[#E5EEFE] p-4 text-center">
-                  <QrCode className="mx-auto mb-1 h-6 w-6 text-[#755A26]" />
+                <div className="rounded-lg bg-surface-strong p-4 text-center">
+                  <QrCode className="mx-auto mb-1 h-6 w-6 text-gold-ink" />
                   <h4 className="font-heading font-bold">
                     Cockpit Orientation
                   </h4>
-                  <p className="mt-1 text-[16px] leading-5 text-[#7B8496]">
+                  <p className="mt-1 text-[16px] leading-5 text-slate">
                     15-minute comprehensive walk-through of drive modes, launch
                     sequences, and telemetry.
                   </p>
                 </div>
-                <div className="rounded-lg bg-[#E5EEFE] p-4 text-center">
-                  <History className="mx-auto mb-1 h-6 w-6 text-[#755A26]" />
+                <div className="rounded-lg bg-surface-strong p-4 text-center">
+                  <History className="mx-auto mb-1 h-6 w-6 text-gold-ink" />
                   <h4 className="font-heading font-bold">
                     Grace Return Period
                   </h4>
-                  <p className="mt-1 text-[16px] leading-5 text-[#7B8496]">
+                  <p className="mt-1 text-[16px] leading-5 text-slate">
                     Strict 30-minute grace window before standard half-day
                     overstay billing activates.
                   </p>
                 </div>
               </div>
-              <p className="mt-2 mx-4 text-sm leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-sm leading-6 text-charcoal">
                 Vehicles must be returned in an equivalent state of cleanliness.
                 Hazardous interior debris, stains on fine hides/alcantara, or
                 excessive grime incur an executive detailing surcharge ranging
@@ -746,49 +746,49 @@ function Terms() {
               number="08"
               title="Insurance & Liability Architecture"
               label={
-                <span className="ml-auto rounded px-2 py-1 text-sm text-[#755A26] font-bold uppercase">
+                <span className="ml-auto rounded px-2 py-1 text-sm text-gold-ink font-bold uppercase">
                   RISK MITIGATION
                 </span>
               }
             >
-              <p className="mt-2 mx-4 text-md leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-md leading-6 text-charcoal">
                 Operating an ultra-performance vehicle requires clear liability
                 allocation. Clients may choose between verifiable personal
                 transferable full-coverage insurance or the integrated CityRide
                 Shield protocol:
               </p>
               <div className="my-4 grid gap-4 md:grid-cols-2">
-                <div className="rounded-lg bg-[#EFF4FF] p-5">
+                <div className="rounded-lg bg-surface p-5">
                   <h4 className="flex flex-wrap items-center gap-24 font-bold font-heading">
                     Client Personal Carrier
-                    <span className="rounded bg-[#E5EEFE] px-2 py-0.5 text-[14px] font-heading">
+                    <span className="rounded bg-surface-strong px-2 py-0.5 text-[14px] font-heading">
                       Option A
                     </span>
                   </h4>
-                  <p className="mt-2 text-[15px] leading-5 text-[#45474C]">
+                  <p className="mt-2 text-[15px] leading-5 text-charcoal">
                     Comprehensive and collision limits must equal or exceed
                     $250,000 to cover replacement value of exotic assets.
                     Written declaration page must be verified prior to booking.
                   </p>
                   <p className="mt-3 flex items-center text-sm font-heading">
-                    <Shield className="mx-2 h-6 w-6 text-[#755A26]" />
+                    <Shield className="mx-2 h-6 w-6 text-gold-ink" />
                     Primary carrier responds first
                   </p>
                 </div>
-                <div className="rounded-lg bg-[#E5EEFE] shadow-sm p-5">
+                <div className="rounded-lg bg-surface-strong shadow-sm p-5">
                   <h4 className="flex flex-wrap items-center gap-24 font-heading font-bold">
                     CityRide Shield Concierge
-                    <span className="rounded bg-[#FFDB9B] text-[#271900] px-2 py-0.5 text-[14px] font-heading">
+                    <span className="rounded bg-gold text-primary px-2 py-0.5 text-[14px] font-heading">
                       Recommended
                     </span>
                   </h4>
-                  <p className="mt-2 text-[13px] leading-5 text-[#45474C]">
+                  <p className="mt-2 text-[13px] leading-5 text-charcoal">
                     Zero-deductible comprehensive damage waiver covering
                     accidental panel damage, rim curb rashes, and windshield
                     stress cracks when driving within lawful parameters.
                   </p>
                   <p className="mt-3 flex items-center text-sm font-heading">
-                    <BadgeCheck className="mx-2 h-6 w-6 text-[#755A26]" />
+                    <BadgeCheck className="mx-2 h-6 w-6 text-gold-ink" />
                     Zero deductible on covered damages
                   </p>
                 </div>
@@ -796,7 +796,7 @@ function Terms() {
               <p className="mx-4 mt-2">
                 <span className="font-bold text-charcoal">
                   Gross Negligence Exclusion:
-                </span>
+                </span>{" "}
                 Neither insurance policy covers mechanical damage resulting from
                 reckless operation, redline over-revving, driving through
                 standing floodwaters, or operating while under intoxication or
@@ -813,59 +813,58 @@ function Terms() {
                 </span>
               }
             >
-              <p className="mt-2 mx-4 text-base leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-base leading-6 text-charcoal">
                 To safeguard vehicle mechanical integrity and community safety,
-                the following operational environments and actions are
+                the following operational environments and actions are{" "}
                 <span className="font-bold text-charcoal">
                   expressly prohibited
-                </span>
-                :
+                </span>:
               </p>
-              <div className="mt-6 mx-4 grid gap-2 md:grid-cols-2">
-                <div className="rounded-lg bg-[#EFF4FF] p-4">
+              <div className="mt-6 sm:mx-4 grid grid-cols-1 gap-2 md:grid-cols-2">
+                <div className="rounded-lg bg-surface p-4">
                   <h4 className="flex items-center gap-2 font-bold font-heading">
                     <Ban className="w-6 h-6 mt-1 shrink-0 text-[#BA1A1A]" />
                     Racetrack &amp; Autocross
                   </h4>
-                  <p className="mx-8">
+                  <p className="mt-2 sm:mx-8">
                     Closed-course driving, drag racing, time attacks, or dyno
                     pulls unless part of an officially sanctioned CityRide Track
                     Event.
                   </p>
                 </div>
-                <div className="rounded-lg bg-[#EFF4FF] p-4">
+                <div className="rounded-lg bg-surface p-4">
                   <h4 className="flex items-center gap-2 font-bold font-heading">
                     <Ban className="w-6 h-6 mt-1 shrink-0 text-[#BA1A1A]" />
                     Drifting &amp; Burnouts
                   </h4>
-                  <p className="mx-8">
+                  <p className="mt-2 sm:mx-8">
                     Tire shredding, deliberate donut maneuvers, or intentional
                     traction defeat causing anomalous tire tread degradation.
                   </p>
                 </div>
-                <div className="rounded-lg bg-[#EFF4FF] p-4">
+                <div className="rounded-lg bg-surface p-4">
                   <h4 className="flex items-center gap-2 font-bold font-heading">
                     <CigaretteOff className="w-6 h-6 mt-1 shrink-0 text-[#BA1A1A]" />
                     Smoking &amp; Vaping
                   </h4>
-                  <p className="mx-8">
+                  <p className="mt-2 sm:mx-8">
                     Zero tolerance smoking, combustion products, or vaping
                     within vehicle cabins. Automatic $1,000 thermal ionization
                     sanitization fee.
                   </p>
                 </div>
-                <div className="rounded-lg bg-[#EFF4FF] p-4">
+                <div className="rounded-lg bg-surface p-4">
                   <h4 className="flex items-center gap-2 font-bold font-heading">
                     <PawPrint className="w-6 h-6 mt-1 shrink-0 text-[#BA1A1A]" />
                     Pets &amp; Animals
                   </h4>
-                  <p className="mx-8">
+                  <p className="mt-2 sm:mx-8">
                     Non-crated animals or domestic pets in vehicles equipped
                     with semi-aniline leather or delicate suede surfaces.
                   </p>
                 </div>
               </div>
-              <p className="mt-2 mx-4 text-base leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-base leading-6 text-charcoal">
                 Violation of any prohibition empowers CityRide to instantly
                 disable ignition via remote encrypted telematics and effect
                 immediate vehicle repossession without refund.
@@ -876,45 +875,45 @@ function Terms() {
               number="10"
               title="Data Protection & Privacy"
               label={
-                <span className="ml-auto rounded px-2 py-1 text-sm text-[#755A26] font-bold uppercase">
+                <span className="ml-auto rounded px-2 py-1 text-sm text-gold-ink font-bold uppercase">
                   TELEMETRY & CONFIDENTIALITY
                 </span>
               }
             >
-              <p className="mt-2 mx-4 text-md leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-md leading-6 text-charcoal">
                 CityRide upholds Swiss-grade discretion for all high-profile
                 clients, dignitaries, and private executives. Concurrently, our
                 vehicles employ sophisticated onboard telemetry systems to
                 monitor drivetrain vitals and preserve security.
               </p>
-              <ul className="mx-4 mt-8 space-y-2 pl-2">
+              <ul className="mt-6 space-y-4 sm:mx-4 sm:pl-2">
                 <li className="flex items-start gap-2 text-sm">
-                  <Lock className="h-4 w-4 shrink-0 text-[#755A26]" />
+                  <Lock className="h-4 w-4 shrink-0 text-gold-ink" />
                   <p>
                     <span className="font-heading font-bold">
                       Encrypted Geolocation:
-                    </span>
+                    </span>{" "}
                     Telematics log coordinates exclusively for geofence security
                     and stolen vehicle recovery. Data is strictly sealed and
                     never monetized.
                   </p>
                 </li>
                 <li className="flex items-start gap-2 text-sm">
-                  <Lock className="h-4 w-4 shrink-0 text-[#755A26]" />
+                  <Lock className="h-4 w-4 shrink-0 text-gold-ink" />
                   <p>
                     <span className="font-heading font-bold">
                       Mechanical Telemetry:
-                    </span>
+                    </span>{" "}
                     Real-time engine temperatures, oil pressures, RPM peaks, and
                     tire pressures are monitored to preempt mechanical faults.
                   </p>
                 </li>
                 <li className="flex items-start gap-2 text-sm">
-                  <Lock className="h-4 w-4 shrink-0 text-[#755A26]" />
+                  <Lock className="h-4 w-4 shrink-0 text-gold-ink" />
                   <p>
                     <span className="font-heading font-bold">
                       Client Non-Disclosure Guarantee:
-                    </span>
+                    </span>{" "}
                     All personal identities, itineraries, drop-off locations,
                     and companion records are permanently purged after statutory
                     accounting requirements expire.
@@ -927,19 +926,19 @@ function Terms() {
               number="11"
               title="Concierge & Legal Contact"
               label={
-                <span className="ml-auto rounded px-2 py-1 text-sm text-[#755A26] font-bold uppercase">
+                <span className="ml-auto rounded px-2 py-1 text-sm text-gold-ink font-bold uppercase">
                   CREDENTIAL CRITERIA
                 </span>
               }
             >
-              <p className="mt-2 mx-4 text-md leading-6 text-[#45474C]">
+              <p className="mt-2 mx-4 text-md leading-6 text-charcoal">
                 For statutory service of notice, corporate leasing governance
                 questions, or customized contractual riders for long-term
                 private charters, direct all formal correspondence to:
               </p>
               <div className="my-2 grid gap-4 sm:grid-cols-2">
                 <div className="rounded-lg bg-canvas p-4">
-                  <p className="text-xs font-bold uppercase text-[#755A26]">
+                  <p className="text-xs font-bold uppercase text-gold-ink">
                     Office of Legal Counsel
                   </p>
                   <p className="mt-1 text-xl font-bold">
@@ -950,15 +949,15 @@ function Terms() {
                   </p>
                 </div>
                 <div className="rounded-lg bg-canvas p-4">
-                  <p className="text-xs font-bold uppercase text-[#755A26]">
+                  <p className="text-xs font-bold uppercase text-gold-ink">
                     Direct Communication
                   </p>
                   <p className="flex gap-1 mt-1 text-[14px] font-bold">
-                    <Mail className="h-4 w-4 shrink-0 text-[#755A26]" />
+                    <Mail className="h-4 w-4 shrink-0 text-gold-ink" />
                     legal@cityride.com
                   </p>
                   <p className="flex gap-1 mt-1 text-[14px] font-bold">
-                    <Phone className="h-4 w-4 shrink-0 text-[#755A26]" />
+                    <Phone className="h-4 w-4 shrink-0 text-gold-ink" />
                     +9702335689
                   </p>
                 </div>
@@ -967,16 +966,16 @@ function Terms() {
           </ul>
         </div>
       </section>
-      <div className=" flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between mt-2 mx-4 sm:mx-8 mb-8 rounded-lg bg-gradient-to-r from-black via-black to-[#211907] p-6 text-white shadow-lg">
-        <div className="mt-2 mx-4">
-          <p className="flex items-center gap-1 text-[#FFDEA6] text-[13px]">
-            <CircleHelp className="h-4 w-4 shrink-0 text-[#FFDEA6]" />
+      <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between mt-2 mx-4 sm:mx-6 lg:mx-12 min-[1440px]:mx-auto max-w-[1344px] mb-8 rounded-lg bg-gradient-to-r from-primary via-primary to-charcoal p-6 text-white shadow-lg">
+        <div className="mt-2 sm:mx-4">
+          <p className="flex items-center gap-1 text-gold text-[13px]">
+            <CircleHelp className="h-4 w-4 shrink-0 text-gold" />
             24/7 DEDICATED RESOLUTION
           </p>
-          <h2 className="text-5xl font-bold">
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold">
             Need clarification on our terms?
           </h2>
-          <p className="mt-2 text-[#BEC7DA] text-base">
+          <p className="mt-2 text-canvas/75 text-base">
             Contact our concierge team for help with rental terms, insurance
             requirements, or delivery arrangements.
           </p>
@@ -984,14 +983,14 @@ function Terms() {
         <div className="flex flex-col gap-2 sm:flex-row lg:shrink-0 mx-auto">
           <Link
             to="/popular-questions"
-            className="flex items-center gap-1 whitespace-nowrap bg-white text-[#131C27] px-6 py-3 text-sm font-semibold text-primary transition-colors duration-150 hover:bg-[#C7A260]"
+            className="flex items-center gap-1 whitespace-nowrap bg-white px-6 py-3 text-sm font-semibold text-primary transition-colors duration-150 hover:bg-gold-hover"
           >
             <SquareLetterQ className="h-4 w-4 shrink-0" />
             View Client FAQ
           </Link>
           <Link
             to="/contact"
-            className="flex items-center gap-1 whitespace-nowrap bg-[#755A26] text-white px-4 py-2 text-sm font-semibold text-primary transition-colors duration-150 hover:bg-[#C7A260]"
+            className="flex items-center gap-1 whitespace-nowrap bg-gold px-4 py-2 text-sm font-semibold text-primary transition-colors duration-150 hover:bg-gold-hover"
           >
             <Phone className="h-4 w-4 shrink-0" />
             Contact Concierge

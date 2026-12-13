@@ -5,7 +5,7 @@ function ReviewCard({ quote, name, role }) {
     <Link
       to="/reviews"
       aria-label={`Read reviews, including the one from ${name}`}
-      className="block rounded-lg border border-gray-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md focus-visible:outline-2 focus-visible:outline-gold"
+      className="block rounded-lg border border-primary/10 bg-white p-5 shadow-sm transition-shadow hover:shadow-md focus-visible:outline-2 focus-visible:outline-gold"
     >
       <div
         className="mb-2 flex gap-1 text-gold"

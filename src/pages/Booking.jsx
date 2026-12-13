@@ -6,13 +6,23 @@ import BookingForm from "../components/BookingForm";
 import { priceTrip } from "../components/RentalSummary";
 
 export default function Booking() {
-  const { slug } = useParams(),
-    [params] = useSearchParams(),
-    { bookings } = useDemoAccount();
+  // js
+  const { slug } = useParams();
+  const [params] = useSearchParams();
+  const { bookings } = useDemoAccount();
   const { cars, loading, error } = useCars();
-  const car = cars.find((c) => c.slug === slug && c.isBookable === true);
-  const id = params.get("edit"),
-    old = bookings.find((b) => b.id === id && b.slug === slug);
+
+  // Check if a specific car is selected
+  function selectedCar() {
+    return cars.find(car => car.slug === slug && car.isBookable === true);
+  }
+
+  // Select the car category and load its image
+  const car = selectedCar();
+  const id = params.get("edit");
+  const old = bookings.find(booking => booking.id === id && booking.slug === slug);
+
+  // Shown when no specific car is selected
   if (loading || error || !car)
     return (
       <main className="p-8">
@@ -42,11 +52,12 @@ export default function Booking() {
     />
   );
 }
+
 function Reservation({ car, old, params }) {
-  const navigate = useNavigate(),
-    { saveBooking } = useDemoAccount();
-  const start = old?.pickup || params.get("pickup") || "",
-    end = old?.dropoff || params.get("return") || "";
+  const navigate = useNavigate();
+  const { saveBooking } = useDemoAccount();
+  const start = old?.pickup || params.get("pickup") || "";
+  const end = old?.dropoff || params.get("return") || "";
   const [fields, setFields] = useState({
     firstName: "",
     lastName: "",
@@ -67,36 +78,39 @@ function Reservation({ car, old, params }) {
     requests: old?.requests || "",
     agreement: false,
   });
-  const [message, setMessage] = useState("");
-  const pickup = fields.pickupDate + "T" + fields.pickupTime,
-    dropoff = fields.returnDate + "T" + fields.returnTime;
+
+  // Show a message
+  const [message, showMessage] = useState("");
+
+  const pickup = fields.pickupDate + "T" + fields.pickupTime;
+  const dropoff = fields.returnDate + "T" + fields.returnTime;
   const endLocation =
     fields.returnLocation === "Same" ? fields.pickup : fields.returnLocation;
   const premium = fields.protection === "premium";
-  const quote = priceTrip(
-    car.dailyPrice,
-    pickup,
-    dropoff,
-    premium,
-    fields.extraDriver,
-  );
-  function change(e) {
-    const { name, type, checked, value } = e.target;
+
+  // Update reservation summary
+  const quote = priceTrip(car.dailyPrice, pickup, dropoff, premium, fields.extraDriver);
+
+  // Update the summary when inputs change
+  function updateSummary(event) {
+    const { name, type, checked, value } = event.target;
     setFields((prev) => ({
       ...prev,
       [name]: type === "checkbox" ? checked : value,
     }));
-    setMessage("");
+    showMessage("");
   }
-  function submit(e) {
-    e.preventDefault();
+
+  // Confirm booking
+  function submit(event) {
+    event.preventDefault();
     if (!quote || new Date(pickup) <= new Date())
-      return setMessage("Choose a future pickup and a later return.");
+      return showMessage("Choose a future pickup and a later return.");
     const birthday = new Date(fields.birthDate + "T00:00");
     const minAge = Number(car.minimumAge) || 25;
     birthday.setFullYear(birthday.getFullYear() + minAge);
     if (birthday > new Date(pickup))
-      return setMessage(
+      return showMessage(
         "The primary driver must be at least " +
           minAge +
           " on the pickup date.",
@@ -106,7 +120,7 @@ function Reservation({ car, old, params }) {
       !fields.lastName.trim() ||
       !fields.license.trim()
     )
-      return setMessage("Complete the driver information.");
+      return showMessage("Complete the driver information.");
     const item = {
       id:
         old?.id ||
@@ -136,7 +150,7 @@ function Reservation({ car, old, params }) {
     try {
       saveBooking(item);
     } catch (err) {
-      setMessage(err.message);
+      showMessage(err.message);
       return;
     }
     navigate("/booking-confirmation/" + item.id, { replace: true });
@@ -151,7 +165,7 @@ function Reservation({ car, old, params }) {
         endLocation,
         fields,
         message,
-        change,
+        updateSummary,
         submit,
       }}
     />

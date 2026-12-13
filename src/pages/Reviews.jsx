@@ -43,15 +43,15 @@ export default function Reviews() {
     <>
       <main>
         <section className="pt-10">
-          <div className="mx-auto px-5 md:px-8 lg:px-12">
+          <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-12">
             <p className="text-sm text-slate">
               <Link to="/">Home</Link> / Reviews
             </p>
-            <p className="mt-5 inline-block rounded-full bg-[#FFDEA6]/50 px-3 py-1 text-[11px] font-bold uppercase">
+            <p className="mt-5 inline-block rounded-full bg-gold/20 px-3 py-1 text-[11px] font-bold uppercase">
               • Patron Testimonials &amp; Ratings
             </p>
             <h1 className="mt-3 text-4xl font-bold">Client Reviews</h1>
-            <p className="mt-2 max-w-2xl text-[15px] text-[#45474C]">
+            <p className="mt-2 max-w-2xl text-[15px] text-charcoal">
               Explore patron experiences with our vehicles, bookings and
               concierge service.
             </p>
@@ -59,7 +59,7 @@ export default function Reviews() {
             {open && signedIn && (
               <ReviewForm onSave={add} onCancel={() => setOpen(false)} />
             )}
-            <nav className="mt-8 rounded border border-gray-200 bg-white p-4">
+            <nav className="mt-8 rounded border border-primary/10 bg-white p-4">
               <div aria-label="Review topics" className="flex flex-wrap gap-2">
                 {topics.map((t) => (
                   <button
@@ -80,12 +80,12 @@ export default function Reviews() {
               {filtered.slice((page - 1) * 6, page * 6).map((r) => (
                 <article
                   key={r.id}
-                  className="rounded-lg border border-gray-200 bg-white p-5"
+                  className="rounded-lg border border-primary/10 bg-white p-5"
                 >
                   <div className="flex flex-wrap justify-between gap-2">
                     <h2 className="font-heading font-bold">{r.name}</h2>
                     <span
-                      className="text-[#755A26]"
+                      className="text-gold-ink"
                       aria-label={r.rating + " out of 5"}
                     >
                       {"★".repeat(r.rating)}
@@ -96,7 +96,7 @@ export default function Reviews() {
                   <blockquote className="mt-3 text-sm leading-6">
                     “{r.quote}”
                   </blockquote>
-                  <p className="mt-4 text-xs text-[#755A26]">{r.category}</p>
+                  <p className="mt-4 text-xs text-gold-ink">{r.category}</p>
                 </article>
               ))}
             </div>
