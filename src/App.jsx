@@ -74,14 +74,10 @@ export default function App() {
             </RequireAccount>
           }
         />
-        <Route
-          path="/change-password"
-          element={
-            <RequireAccount>
-              <ChangePassword />
-            </RequireAccount>
-          }
-        />
+       <Route
+  path="/change-password"
+  element={<ChangePassword />}
+/>
         <Route path="/contact" element={<Contact />} />
         <Route path="/reviews" element={<Reviews />} />
         <Route
