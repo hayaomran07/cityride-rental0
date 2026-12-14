@@ -216,7 +216,7 @@ export default function ChangePassword() {
 
                         <div className="rounded bg-surface p-4">
                             <label className="flex items-start gap-3">
-                                <input type="checkbox" disabled className="mt-1" />
+                                <input type="checkbox" className="mt-1" />
                                 <span>
                                     <strong className="text-sm">Enable Additional Account Security</strong>
                                     <span className="mt-1 block text-xs text-charcoal/80">
