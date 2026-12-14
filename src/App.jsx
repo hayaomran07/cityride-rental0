@@ -12,6 +12,7 @@ import BookingConfirmation from "./pages/BookingConfirmation";
 import Favorites from "./pages/Favorites";
 import MyBookings from "./pages/MyBookings";
 import Login from "./pages/Login";
+import ForgotPassword from "./pages/ForgotPassword";
 import Register from "./pages/Register";
 import ChangePassword from "./pages/ChangePassword";
 import PopularQuestions from "./pages/PopularQuestions";
@@ -21,8 +22,9 @@ import Contact from "./pages/Contact";
 import Reviews from "./pages/Reviews";
 export default function App() {
   const { pathname, hash } = useLocation();
-  const hideFooter = ["/login", "/register", "/favorites", "/my-bookings", "/change-password"]
-    .includes(pathname.toLowerCase().replace(/\/+$/, ""));
+  const page = pathname.toLowerCase().replace(/\/+$/, "");
+  const hideFooter = ["/login", "/forgot-password", "/register", "/favorites", "/my-bookings", "/change-password"]
+    .includes(page);
   useEffect(() => {
     if (hash)
       document
@@ -33,7 +35,7 @@ export default function App() {
   return (
     <DemoAccountProvider>
       {/* Header */}
-      <Header />
+      {page !== "/forgot-password" && <Header />}
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -41,6 +43,7 @@ export default function App() {
         <Route path="/cars" element={<Cars />} />
         <Route path="/cars/:slug" element={<CarDetails />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/forgot-password" element={<ForgotPassword />} />
         <Route path="/register" element={<Register />} />
         <Route path="/popular-questions" element={<PopularQuestions />} />
         <Route path="/booking" element={<Navigate to="/cars" replace />} />

@@ -115,7 +115,7 @@ export default function Login() {
             </label>
         </div>
 
-        <Link to="/contact"
+        <Link to="/forgot-password"
            className="text-xs text-gold-ink">
             Forgot password?
         </Link>
