@@ -3,8 +3,12 @@
 @theme {
   --color-primary: #101827;
   --color-gold: #d6b477;
+  --color-gold-hover: #c7a260;
+  --color-gold-ink: #755a26;
   --color-charcoal: #202938;
-  --color-slate: #727b89;
+  --color-slate: #566173;
+  --color-surface: #edf1f9;
+  --color-surface-strong: #e0e9f9;
   --color-canvas: #f8f9ff;
 
   --font-heading: "Manrope", sans-serif;
@@ -35,7 +39,7 @@
     min-width: 0;
   }
   :focus-visible {
-    outline: 2px solid #755a26;
+    outline: 2px solid var(--color-gold-ink);
     outline-offset: 3px;
   }
 }
@@ -50,7 +54,7 @@
   }
 }
 [data-terms-hero] {
-  background: linear-gradient(115deg, #eff4ff, #f8f9ff 72%, #ffdea64d);
+  background: linear-gradient(115deg, var(--color-surface), var(--color-canvas) 72%, color-mix(in srgb, var(--color-gold) 20%, transparent));
 }
 .account-layout article,
 .account-layout section,
@@ -61,6 +65,7 @@ main form {
 @layer base {
   body {
     background-color: var(--color-canvas);
+    accent-color: var(--color-gold-ink);
   }
   button,
   summary,
@@ -77,5 +82,14 @@ main form {
   }
   .account-layout > nav {
     min-height: calc(100vh - 8rem);
+  }
+}
+
+/* Keep form text readable when focusing fields on small screens. */
+@media (max-width: 767px) {
+  input:not([type="checkbox"], [type="radio"], [type="range"], [type="hidden"]),
+  select,
+  textarea {
+    font-size: max(1rem, 16px);
   }
 }

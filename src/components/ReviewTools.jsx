@@ -1,15 +1,14 @@
-import { Link } from "react-router";
 export const topics = [
   "All Reviews",
   "Vehicle Quality",
   "Booking Experience",
   "Customer Service",
 ];
-export function ReviewSummary({ reviews, onWrite }) {
+export function ReviewSummary({ reviews }) {
   const average =
     reviews.reduce((sum, r) => sum + r.rating, 0) / reviews.length;
   return (
-    <section className="my-6 grid items-center gap-6 rounded-lg border border-gray-200 bg-white p-6 md:grid-cols-3">
+    <section className="my-6 grid items-center gap-6 rounded-lg border border-primary/10 bg-white p-6 md:grid-cols-3">
       <div>
         <h2 className="font-heading font-bold">Overall Fleet Satisfaction</h2>
         <p className="my-2 text-4xl font-bold">
@@ -17,12 +16,6 @@ export function ReviewSummary({ reviews, onWrite }) {
           <small className="text-lg text-slate">/ 5.0</small>
         </p>
         <p className="text-sm">Based on {reviews.length} reviews</p>
-        <button
-          onClick={onWrite}
-          className="mt-3 rounded bg-primary px-4 py-2 text-white transition-colors duration-150 hover:bg-primary/90"
-        >
-          Write a Review
-        </button>
       </div>
       <dl className="space-y-2">
         {[5, 4, 3, 2, 1].map((stars) => {
@@ -33,7 +26,7 @@ export function ReviewSummary({ reviews, onWrite }) {
               <dd className="flex flex-1 items-center gap-2">
                 <progress
                   aria-label={stars + " star reviews"}
-                  className="h-2 w-full accent-[#755A26]"
+                  className="h-2 w-full accent-gold-ink"
                   max={reviews.length}
                   value={count}
                 />
@@ -43,14 +36,11 @@ export function ReviewSummary({ reviews, onWrite }) {
           );
         })}
       </dl>
-      <div className="rounded-lg bg-[#EFF4FF] p-5">
+      <div className="rounded-lg bg-surface p-5">
         <h3 className="font-bold">CityRide rental standards</h3>
         <p className="my-2 text-sm">
           Chassis match guarantee · Concierge support
         </p>
-        <Link to="/cars" className="text-sm font-semibold underline">
-          Explore Fleet →
-        </Link>
       </div>
     </section>
   );
@@ -125,12 +115,12 @@ export function ReviewForm({ onSave, onCancel }) {
       </label>
       <p className="text-sm">Your demo review is saved in this browser.</p>
       <div className="flex gap-4">
-        <button className="rounded bg-gold px-4 py-2 transition-colors duration-150 hover:bg-gold/90">
+        <button className="rounded bg-gold px-4 py-2 transition-colors duration-150 hover:bg-gold-hover">
           Save review
         </button>
         <button
           type="button"
-          className="rounded bg-primary text-canvas px-2 py-1 transition-colors duration-150 hover:bg-primary/90"
+          className="rounded bg-primary text-canvas px-2 py-1 transition-colors duration-150 hover:bg-charcoal"
           onClick={onCancel}
         >
           Cancel

@@ -1,10 +1,15 @@
 import useDemoAccount from "../hooks/useDemoAccount";
 import { useRef } from "react";
 import { User } from "lucide-react";
-import { Link, NavLink } from "react-router";
+import { Link, NavLink, useLocation } from "react-router";
 function Header() {
   const { signedIn, logout } = useDemoAccount();
   const menuRef = useRef(null);
+  const { pathname, search, hash, state } = useLocation();
+  const loginState = /^\/(login|register)\/*$/i.test(pathname)
+    ? state
+    : { from: pathname + search + hash };
+
   async function handleLogout() {
     try {
       await logout();
@@ -35,8 +40,9 @@ function Header() {
   }
   return (
     <>
+      {/* the top navigation bar */}
       <header className="sticky top-0 z-50 h-[72px] bg-primary border-b border-charcoal">
-        <nav className="mx-auto flex h-full items-center justify-between px-4 sm:px-6 lg:px-12">
+        <nav className="mx-auto max-w-[1440px] flex h-full items-center justify-between px-4 sm:px-6 lg:px-12">
           <div className="flex items-center gap-3">
             <button
               type="button"
@@ -47,6 +53,7 @@ function Header() {
             >
               ☰
             </button>
+            {/* CityRide Logo */}
             <NavLink
               to="/"
               end
@@ -60,7 +67,7 @@ function Header() {
                 strokeWidth="3.5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="w-10 h-10 mr-3 shrink-0 border border-gold rounded-full p-1 text-gold"
+                className="w-10 h-10 mr-3 max-[375px]:hidden shrink-0 border border-gold rounded-full p-1 text-gold"
                 aria-hidden="true"
               >
                 <path d="M32 14H24C12 14 6 22 6 32S12 50 24 50H31" />
@@ -78,7 +85,7 @@ function Header() {
                 to="/"
                 end
                 aria-current="page"
-                className="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+                className="relative block pb-1 text-sm font-semibold text-canvas/75 transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
               >
                 Home
               </NavLink>
@@ -86,7 +93,7 @@ function Header() {
             <li>
               <NavLink
                 to="/cars"
-                className="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+                className="relative block pb-1 text-sm font-semibold text-canvas/75 transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
               >
                 Our Cars
               </NavLink>
@@ -95,7 +102,7 @@ function Header() {
               <NavLink
                 to="/about"
                 aria-current="page"
-                className="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+                className="relative block pb-1 text-sm font-semibold text-canvas/75 transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
               >
                 About Us
               </NavLink>
@@ -103,19 +110,20 @@ function Header() {
             <li>
               <NavLink
                 to="/contact"
-                className="relative block pb-1 text-sm font-semibold text-slate transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
+                className="relative block pb-1 text-sm font-semibold text-canvas/75 transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100 aria-[current=page]:text-white aria-[current=page]:after:scale-x-100"
               >
                 Contact
               </NavLink>
             </li>
           </ul>
+          {/* Fleet Booking and Account Buttons */}
           <div className="hidden items-center gap-8 lg:flex">
             <ul className="flex items-center gap-6">
               <li>
                 {signedIn ? (
                   <button
                     type="button"
-                    className="text-sm font-semibold text-slate hover:text-white"
+                    className="text-sm font-semibold text-canvas/75 hover:text-white"
                     onClick={handleLogout}
                   >
                     Sign out
@@ -123,7 +131,8 @@ function Header() {
                 ) : (
                   <Link
                     to="/login"
-                    className="whitespace-nowrap text-sm font-semibold text-slate transition-colors duration-300 hover:text-white"
+                    state={loginState}
+                    className="whitespace-nowrap text-sm font-semibold text-canvas/75 transition-colors duration-300 hover:text-white"
                   >
                     Sign in
                   </Link>
@@ -133,6 +142,7 @@ function Header() {
                 {!signedIn && (
                   <Link
                     to="/register"
+                    state={loginState}
                     className="whitespace-nowrap text-sm font-semibold text-white"
                   >
                     Register
@@ -142,7 +152,7 @@ function Header() {
               <li>
                 <Link
                   to="/#Booking"
-                  className="whitespace-nowrap rounded bg-gold px-4 py-2 text-sm font-semibold text-primary transition-colors duration-150 hover:bg-[#C7A260]"
+                  className="whitespace-nowrap rounded bg-gold px-4 py-2 text-sm font-semibold text-primary transition-colors duration-150 hover:bg-gold-hover"
                 >
                   Book a Car
                 </Link>
@@ -172,7 +182,7 @@ function Header() {
         onClick={handleMenuClick}
         id="mobile-menu"
         aria-labelledby="mobile-menu-title"
-        className="fixed inset-y-0 left-0 m-0 h-full max-h-none w-72 max-w-[85vw] overflow-y-auto bg-primary p-5 text-white backdrop:bg-black/50 motion-safe:open:animate-drawer-in "
+        className="fixed inset-y-0 left-0 m-0 h-full max-h-none w-72 max-w-[85vw] overflow-y-auto bg-primary p-5 text-white backdrop:bg-primary/50 motion-safe:open:animate-drawer-in "
       >
         <div className="flex items-center justify-between">
           <h2 id="mobile-menu-title" className="text-lg font-bold">
@@ -206,21 +216,31 @@ function Header() {
           <NavLink className="aria-[current=page]:text-gold" to="/contact">
             Contact
           </NavLink>
-          <Link to="/my-bookings" className="flex items-center gap-2">
-            My Account
-          </Link>
+          <NavLink to="/my-bookings" className="aria-[current=page]:text-gold">
+            {signedIn ? "My Bookings" : "My Account"}
+          </NavLink>
+          {signedIn && (
+            <>
+              <NavLink to="/favorites" className="aria-[current=page]:text-gold">
+                My Favorites
+              </NavLink>
+              <NavLink to="/change-password" className="aria-[current=page]:text-gold">
+                Security &amp; Password
+              </NavLink>
+            </>
+          )}
           {signedIn ? (
             <button
               type="button"
-              className="text-sm font-semibold text-slate hover:text-white"
+              className="text-sm font-semibold text-canvas/75 hover:text-white"
               onClick={handleLogout}
             >
               Sign out
             </button>
           ) : (
-            <Link to="/login">Sign In</Link>
+            <Link to="/login" state={loginState}>Sign In</Link>
           )}
-          {!signedIn && <Link to="/register">Register</Link>}
+          {!signedIn && <Link to="/register" state={loginState}>Register</Link>}
           <Link
             to="/#Booking"
             className="rounded bg-gold px-4 py-3 font-semibold text-primary"
