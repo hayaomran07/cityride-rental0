@@ -1,5 +1,6 @@
 import {
   useEffect,
+  useRef,
   useState,
   useContext,
   createContext,
@@ -13,6 +14,7 @@ export default function useCars() {
   return useContext(Catalog);
 }
 export function FleetProvider({ children }) {
+  const lastCarList = useRef(null);
   const [cars, setCars] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -47,7 +49,7 @@ export function FleetProvider({ children }) {
 
   return createElement(
     Catalog.Provider,
-    { value: { cars, loading, error } },
+    { value: { cars, loading, error, lastCarList } },
     children,
   );
 }

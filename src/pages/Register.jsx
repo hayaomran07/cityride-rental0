@@ -1,8 +1,9 @@
-import { Link } from "react-router";
+import { Link, useLocation } from "react-router";
 import { demoEmail, passwordRules } from "../hooks/useDemoAccount";
 import { useState } from "react";
 
 export default function Register() {
+  const location = useLocation();
   const [message, setMessage] = useState("");
 
   function submit(event) {
@@ -201,7 +202,7 @@ export default function Register() {
 
                     <p className="text-sm text-charcoal">
                         Already have a CityRide account?
-                        <Link to="/login"
+                        <Link to="/login" state={location.state}
                             className="font-semibold text-primary underline hover:text-gold-ink">
                             Sign In
                         </Link>

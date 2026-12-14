@@ -1,13 +1,14 @@
-import { useState } from "react";
-import { Link, useSearchParams } from "react-router";
+import { useEffect, useState } from "react";
+import { Link, useLocation, useSearchParams } from "react-router";
 import FleetCard from "../components/FleetCard";
 import useCars from "../hooks/useCars";
 
 export default function Cars() {
-  const { cars, loading, error } = useCars();
+  const { cars, loading, error, lastCarList } = useCars();
   const [params, setParams] = useSearchParams();
-  const [page, setPage] = useState(1);
-  const [filters, setFilters] = useState({
+  const location = useLocation();
+  const [page, setPage] = useState(location.state?.page || 1);
+  const [filters, setFilters] = useState(location.state?.filters || {
     q: "",
     sort: "featured",
     seats: "",
@@ -17,6 +18,15 @@ export default function Cars() {
   });
   const category = params.get("category") || "";
   const fleet = cars.filter(car => car.isBookable === true);
+
+  // Keep the same car list when returning from sign in.
+  useEffect(() => {
+    lastCarList.current = {
+      from: location.pathname + location.search + location.hash,
+      page,
+      filters,
+    };
+  }, [lastCarList, location, page, filters]);
 
   function update(key, value) {
     setFilters((old) => ({ ...old, [key]: value }));

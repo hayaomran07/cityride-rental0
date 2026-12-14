@@ -1,10 +1,15 @@
 import useDemoAccount from "../hooks/useDemoAccount";
 import { useRef } from "react";
 import { User } from "lucide-react";
-import { Link, NavLink } from "react-router";
+import { Link, NavLink, useLocation } from "react-router";
 function Header() {
   const { signedIn, logout } = useDemoAccount();
   const menuRef = useRef(null);
+  const { pathname, search, hash, state } = useLocation();
+  const loginState = /^\/(login|register)\/*$/i.test(pathname)
+    ? state
+    : { from: pathname + search + hash };
+
   async function handleLogout() {
     try {
       await logout();
@@ -126,6 +131,7 @@ function Header() {
                 ) : (
                   <Link
                     to="/login"
+                    state={loginState}
                     className="whitespace-nowrap text-sm font-semibold text-canvas/75 transition-colors duration-300 hover:text-white"
                   >
                     Sign in
@@ -136,6 +142,7 @@ function Header() {
                 {!signedIn && (
                   <Link
                     to="/register"
+                    state={loginState}
                     className="whitespace-nowrap text-sm font-semibold text-white"
                   >
                     Register
@@ -231,9 +238,9 @@ function Header() {
               Sign out
             </button>
           ) : (
-            <Link to="/login">Sign In</Link>
+            <Link to="/login" state={loginState}>Sign In</Link>
           )}
-          {!signedIn && <Link to="/register">Register</Link>}
+          {!signedIn && <Link to="/register" state={loginState}>Register</Link>}
           <Link
             to="/#Booking"
             className="rounded bg-gold px-4 py-3 font-semibold text-primary"

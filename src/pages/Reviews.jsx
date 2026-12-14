@@ -1,12 +1,11 @@
 import { useState } from "react";
-import { Link, useNavigate } from "react-router";
+import { Link } from "react-router";
 import { reviewSamples } from "./reviewSamples";
 import FleetPhoto from "../components/FleetPhoto";
 import { ReviewSummary, ReviewForm, topics } from "../components/ReviewTools";
 import useDemoAccount from "../hooks/useDemoAccount";
 export default function Reviews() {
-  const { signedIn } = useDemoAccount(),
-    navigate = useNavigate();
+  const { signedIn } = useDemoAccount();
   const [local, setLocal] = useState(() =>
     JSON.parse(localStorage.getItem("cityride.demo.reviews") || "[]"),
   );
@@ -20,13 +19,6 @@ export default function Reviews() {
       (r) => topic === "All Reviews" || r.category === topic,
     ),
     pages = Math.ceil(filtered.length / 6);
-  function write() {
-    if (!signedIn) {
-      navigate("/login", { state: { from: "/reviews#write" } });
-      return;
-    }
-    setOpen(true);
-  }
   function add(r) {
     const all = [
       r,
@@ -55,7 +47,7 @@ export default function Reviews() {
               Explore patron experiences with our vehicles, bookings and
               concierge service.
             </p>
-            <ReviewSummary reviews={reviews} onWrite={write} />
+            <ReviewSummary reviews={reviews} />
             {open && signedIn && (
               <ReviewForm onSave={add} onCancel={() => setOpen(false)} />
             )}

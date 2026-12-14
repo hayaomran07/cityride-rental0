@@ -1,11 +1,10 @@
-import { Link } from "react-router";
 export const topics = [
   "All Reviews",
   "Vehicle Quality",
   "Booking Experience",
   "Customer Service",
 ];
-export function ReviewSummary({ reviews, onWrite }) {
+export function ReviewSummary({ reviews }) {
   const average =
     reviews.reduce((sum, r) => sum + r.rating, 0) / reviews.length;
   return (
@@ -17,12 +16,6 @@ export function ReviewSummary({ reviews, onWrite }) {
           <small className="text-lg text-slate">/ 5.0</small>
         </p>
         <p className="text-sm">Based on {reviews.length} reviews</p>
-        <button
-          onClick={onWrite}
-          className="mt-3 rounded bg-primary px-4 py-2 text-white transition-colors duration-150 hover:bg-charcoal"
-        >
-          Write a Review
-        </button>
       </div>
       <dl className="space-y-2">
         {[5, 4, 3, 2, 1].map((stars) => {
@@ -48,9 +41,6 @@ export function ReviewSummary({ reviews, onWrite }) {
         <p className="my-2 text-sm">
           Chassis match guarantee · Concierge support
         </p>
-        <Link to="/cars" className="text-sm font-semibold underline">
-          Explore Fleet →
-        </Link>
       </div>
     </section>
   );

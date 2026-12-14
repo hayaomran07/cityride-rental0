@@ -24,7 +24,7 @@ export function FavoriteButton({ car }) {
     if (signedIn) toggleFavorite(car.slug);
     else
       navigate("/login", {
-        state: { from: location.pathname + location.search },
+        state: { from: location.pathname + location.search + location.hash },
       });
   }
   return (

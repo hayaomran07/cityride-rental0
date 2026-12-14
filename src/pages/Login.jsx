@@ -1,9 +1,11 @@
 import { Link, useNavigate, useLocation } from "react-router";
 import useDemoAccount from "../hooks/useDemoAccount";
+import useCars from "../hooks/useCars";
 import { useState } from "react";
 
 export default function Login() {
   const { login } = useDemoAccount();
+  const { lastCarList } = useCars();
   const navigate = useNavigate();
   const location = useLocation();
   const [message, setMessage] = useState("");
@@ -12,11 +14,15 @@ export default function Login() {
   async function submit(event) {
     event.preventDefault();
     if (busy) return;
-    const { em, pass, check } = event.currentTarget.elements;
+    const { email, password, check } = event.currentTarget.elements;
     setBusy(true);
     setMessage("");
     try {
-      const ok = await login(em.value, pass.value, check.checked);
+      const ok = await login(
+        email.value,
+        password.value,
+        check.checked
+      );
       if (!ok) {
         setMessage("Incorrect email/password, Try again.");
         return;
@@ -41,7 +47,7 @@ export default function Login() {
       typeof dest === "string" && /^\/(?!\/)/.test(dest)
         ? dest
         : "/my-bookings",
-      { replace: true },
+      { replace: true, state: lastCarList.current?.from === dest ? lastCarList.current : null },
     );
   }
 
@@ -108,7 +114,7 @@ export default function Login() {
              <div className="flex items-center justify-between mb-6">
 
         <div className="flex items-center gap-2">
-            <input type="checkbox" defaultChecked id="check" />
+            <input type="checkbox" defaultChecked id="check" name="check" />
 
             <label htmlFor="check" className="text-xs text-slate">
                 Remember this device
@@ -134,7 +140,7 @@ export default function Login() {
                     <p className="text-xs text-slate mt-7">
                         Don't have an account?
 
-                        <Link to="/register" className=" underline text-primary font-semibold">
+                        <Link to="/register" state={location.state} className=" underline text-primary font-semibold">
                             Create an account / Register
                         </Link>
                     </p>

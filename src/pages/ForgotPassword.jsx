@@ -9,7 +9,7 @@ export default function ForgotPassword() {
   function submitEmail(event) {
     event.preventDefault();
     event.target.reset();
-    setMessage("Demo only. No email was sent.");
+    setMessage("Authentication sent");
   }
 
   return (
